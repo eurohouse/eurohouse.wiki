@@ -1,6 +1,7 @@
 Eurohouse is a powerful all-inclusive web-based ecosystem project that you can easily deploy and run on your web server.
 Here are the instructions on how to host your own copy of Eurohouse UX/UI source code:
-1. On your server-side device, open Terminal in your server directory and execute **git clone https://github.com/eurohouse/eurohouse** command.
+1. On your server-side device, open Terminal in your server directory and execute the following command:
+**git clone https://github.com/eurohouse/eurohouse**.
 2. Once clone is completed, make sure the Apache HTTP Server is loaded and working.
 3. Open your web browser and go to your server host directory URL.
 4. The app was launched in your web browser while automatically downloading all needed packages. When completed, the app welcome page will show up so you can now use the app and all its features introduced here.
