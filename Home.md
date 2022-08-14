@@ -1,1 +1,1 @@
-Welcome to the eurohouse wiki!
+Welcome to the Eurohouse UX/UI Official GitHub Wiki!
