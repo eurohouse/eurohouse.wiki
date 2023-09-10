@@ -2,22 +2,8 @@
 
 Welcome to the Eurohouse UX/UI Official GitHub Wiki!
 
-Eurohouse is a powerful all-inclusive web-based ecosystem project that you can easily deploy and run on your web server.
+Eurohouse is a powerful all-inclusive web-based ecosystem project that you can easily deploy and run on your web server. It's written on PHP to run on server side, it doesn't require much to run on your web server, just have your Linux operating system, Apache Web server with PHP and Git already installed on your machine.
 
-## Features
+### Elegance Personified
 
-### Functionality
-
-Eurohouse ships with many built-in features, such as Pocket Calculator, Music Player and quick wallpaper switcher located in Apps and Features entry. There are also models to work with different types and data in the app, like objects, files and entities.
-
-### Personalization
-
-Eurohouse offers you the best and most high quality options for customization. You can customize everything here. There are also workspaces for you to switch between the user interface themes quickly. Visual Effects settings menu entry can add some vintage flair to the app user interface using background image filters.
-
-### Comfort
-
-Eurohouse web app is made to be as much easy as possible for both ordinary users and web developers. You don't need to install tons of packages manually. Eurohouse will do all this routine work for you to make sure every app function will work correctly.
-
-### Pleasure
-
-Eurohouse design language was developed to meet the best UX/UI standards in the world. It's simple, elegant and minimalist. The default color scheme used in this design language consists of dark, soft, natural pastel colors. On the top of that, wallpapers from the high quality EuroStyle collection make the app user interface even more realistic and aesthetically pleasing.
+Eurohouse offers you the best and most high quality options for customization. You can customize everything here, from fonts and sound effects to the way your app instance look and feel. There is also such tool like image filters in the Visual Effects settings menu so you can apply them to add some vintage flair to your app.
