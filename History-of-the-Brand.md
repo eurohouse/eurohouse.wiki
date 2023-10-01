@@ -1,0 +1,9 @@
+# Looking back in history
+
+## EXPLORER Project
+
+Eurohouse is a fork of a now-discontinued EXPLORER Project which was developed earlier. The first version of EXPLORER was a standalone Windows program that first has been tested on Windows XP. The project had consisted of various Win32 applications which are to be runned inside their own working directory. Since the version 2 of this project, it had a built-in spatial model and encyclopedia called Explorerpedia. All icons which were used in the EXPLORER apps were inspired by Windows XP. Onward to the third version, there was a drastic change on the look-and-feel of the EXPLORER apps, now the GUI elements have been inspired by the Metro UI design language which have been used in Windows 8/8.1/10 at the time. The version 4.0 of the project is a fully-functional web application.
+
+## Eurohouse UX/UI
+
+A new project was born as a fully-functional web app, with a completely redefined, elegant design. Its first version was a slightly macOS-esque web app with some built-in HTML5 functions like music player and app menu. Second version was introduced with all-dark, elegant design, with some new icons and avatars. The app had multiple menus, each of them has built and designed uniquely. Third version was introduced with a simpler design and improved UI, more similar menus and simpler navigation. The fourth version had many built-in advantages, such as command palette which also can be used as a complex expressions calculator and an equation solver, automatic dependency installation module which can be triggered if the working directory doesn't have Git-based package manager script file. Because of that feature, you don't need to bother installing all dependencies just for the app to work on your web server.
