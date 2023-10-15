@@ -1,8 +1,8 @@
-## Looking back in history
-
-### EXPLORER Project
+## EXPLORER Project
 
 Eurohouse is a fork of a now-discontinued EXPLORER Project which was developed in 2014. The first version of EXPLORER was a standalone Windows program that first has been tested on Windows XP. The project had consisted of various Win32 applications which are to be runned inside their own working directory. Since the version 2 of this project, it had a built-in spatial model and encyclopedia called Explorerpedia. All icons which were used in the EXPLORER apps were inspired by Windows XP. Onward to the third version, there was a drastic change on the look-and-feel of the EXPLORER apps, now the GUI elements have been inspired by the Metro UI design language which have been used in Windows 8/8.1/10 at the time. The version 4.0 of the project is a fully-functional web application, which support was ended with the development of a now-defunct WChart web app, a Twitter-like social media with voting function much like in Reddit.
+
+## Demise of EXPLORER
 
 ### WChart, Webshop & More
 
