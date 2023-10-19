@@ -1,5 +1,9 @@
 ## History of Eurohouse
 
+### A New Brand is Born
+
+A new Eurohouse web app was introduced with an elegant, macOS-esque design and dark buttons. Later versions of Eurohouse web app have contained some UI improvements and some new bleeding-edge, experimental functionality which was continuously tested on any new version of Eurohouse web app. As a promising new Eurohouse web app grew and gained new GitHub stars and clones, there was no need in other competing web app projects. When macOS was going to be removed permanently from GitHub, before that there were some published issues on the web app that it had some errors while being launched on a web browser. Things like that never happened to Eurohouse as this web app was constantly developed and equipped with some new and experimental functionality, and yet it still worked like magic on a web server.
+
 ### Eurohouse UX/UI
 
 A new project was born as a fully-functional web app, with a completely redefined, elegant design. Its first version was a slightly macOS-esque web app with some built-in HTML5 functions like music player and app menu. Second version was introduced with all-dark, elegant design, with some new icons and avatars. The app had multiple menus, each of them has built and designed uniquely. Third version was introduced with a simpler design and improved UI, more similar menus and simpler navigation.
