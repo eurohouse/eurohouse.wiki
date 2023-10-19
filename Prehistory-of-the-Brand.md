@@ -6,7 +6,7 @@ Eurohouse is a fork of a now-discontinued EXPLORER Project which was developed i
 
 ### Things Are Changing
 
-Onward to the third version, there was a drastic change on the look-and-feel of the EXPLORER apps, now the GUI elements have been inspired by the Metro UI design language which have been used in Windows 8/8.1/10 at the time. The version 4.0 of the project is a fully-functional web application, which support was ended with the development of a now-defunct WChart web app, a Twitter-like social media with voting function much like in Reddit.
+Onward to the third version, there was a drastic change on the look-and-feel of the EXPLORER apps, now the GUI elements have been inspired by the Metro UI design language which have been used in Windows 8/8.1/10 at the time. The version 4.0 of the project is a fully-functional web application, which support was ended with the development of a now-defunct WChart web app, a Twitter-like social media with voting function much like in Reddit. The online polls are the one of the promising new web app features.
 
 ### Demise of EXPLORER
 
