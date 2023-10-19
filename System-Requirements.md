@@ -20,7 +20,7 @@
 * Extensions: PHP Apache, PHP Multibyte String, PHP Iconv, PHP BCMath
 ### Recommended Requirements (Benchmark)
 * Device Type: Desktop
-* Platform: Arch Linux, Debian Linux
+* Platform: Ubuntu 23.04
 * Connection: Internet
 * Components: Git, Apache HTTP Server, PHP, MySQL
 * Extensions: PHP Apache, PHP MBString, PHP GD, PHP Iconv, PHP BCMath, PHP Imagick
