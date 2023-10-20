@@ -9,7 +9,7 @@
 * Device Type: Desktop
 * Platform: Ubuntu 23.04
 * Connection: Internet
-* Components: Mozilla Firefox
+* Components: Microsoft Edge
 * Extensions: None
 ## On Server Side
 ### Minimal Requirements
