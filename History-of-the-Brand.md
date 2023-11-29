@@ -26,8 +26,6 @@ Second version was introduced with all-dark, elegant design, with some new icons
 
 The third version had many improvements. Now you could change font used in the web app. A new version of the web app was developed, with a completely redefined, elegant design. There are some improvements like workspaces that allowed to change a group of app settings with one click. Now you could change app settings from different pages globally.
 
-As a promising new Eurohouse web app grew and gained new GitHub stars and clones, there was no need in other competing web app projects. When macOS was going to be removed permanently from GitHub, before that there were some published issues on the web app that it had some errors while being launched on a web browser. Things like that never happened to Eurohouse as this web app was constantly developed and equipped with some new and experimental functionality, and yet it still worked like magic on a web server.
-
 ### 4.0: Accounts and Sessions
 
 The fourth version had many built-in advantages, such as command palette which also can be used as a complex expressions calculator and an equation solver, automatic dependency installation module which can be triggered if the working directory doesn't have Git-based package manager script file. Because of that feature, you don't need to bother installing all dependencies just for the app to work on your web server. There are also some interesting new features as visual effects to set up brightness, contrast and other image filters to the web desktop. It can be useful if you want to add some vintage flair to your web app look.
