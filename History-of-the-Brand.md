@@ -24,6 +24,8 @@ Webshop, a fork of WChart, was created as a free, open source web desktop projec
 
 A new Eurohouse web app was introduced with an elegant, macOS-esque design and dark buttons. Later versions of Eurohouse web app have contained some UI improvements and some new bleeding-edge, experimental functionality which was continuously tested on any new version of Eurohouse web app. Its first version was a slightly macOS-esque web app with some built-in HTML5 functions like music player and app menu.
 
+![Collage](https://github.com/eurohouse/cappuccino/blob/main/cappuccino.000.09.png?raw=true)
+
 ### 2.0: A Growing Web Ecosystem
 
 Second version was introduced with all-dark, elegant design, with some new icons and avatars. The app had multiple menus, each of them has built and designed uniquely. Third version was introduced with a simpler design and improved UI, more similar menus and simpler navigation. Now you could easily change current avatar and color scheme right from welcome screen, in later version it could be done from every page of a web app.
