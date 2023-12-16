@@ -1,5 +1,7 @@
 ## History of EXPLORER
 
+![Collage](https://github.com/eurohouse/cappuccino/blob/main/cappucino.003.22.png?raw=true)
+
 ### 1.0-3.5: Birth of EXPLORER
 
 Eurohouse is a fork of a now-discontinued EXPLORER Project which was developed in 2014. The first version of EXPLORER was a standalone Windows program that first has been tested on Windows XP. The project had consisted of various Win32 applications which are to be runned inside their own working directory. Since the version 2 of this project, it had a built-in spatial model and encyclopedia called Explorerpedia. All icons which were used in the EXPLORER apps were inspired by Windows XP.
