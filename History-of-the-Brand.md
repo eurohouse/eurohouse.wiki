@@ -1,6 +1,6 @@
 ## History of EXPLORER
 
-![Collage](https://github.com/eurohouse/cappuccino/blob/main/cappucino.003.22.png?raw=true)
+![Collage](https://github.com/eurohouse/cappuccino/blob/main/cappuccino.003.22.png?raw=true)
 
 ### 1.0-3.5: Birth of EXPLORER
 
