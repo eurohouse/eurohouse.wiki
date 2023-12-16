@@ -30,11 +30,13 @@ A new Eurohouse web app was introduced with an elegant, macOS-esque design and d
 
 Second version was introduced with all-dark, elegant design, with some new icons and avatars. The app had multiple menus, each of them has built and designed uniquely. Third version was introduced with a simpler design and improved UI, more similar menus and simpler navigation. Now you could easily change current avatar and color scheme right from welcome screen, in later version it could be done from every page of a web app.
 
-![Collage](https://github.com/eurohouse/mascarpone/blob/main/mascarpone.004.14.png?raw=true)
+![Collage](https://github.com/eurohouse/mascarpone/blob/main/mascarpone.004.16.png?raw=true)
 
 ### 3.0: Adding New Features
 
 The third version had many improvements. Now you could change font used in the web app. A new version of the web app was developed, with a completely redefined, elegant design. There are some improvements like workspaces that allowed to change a group of app settings with one click. Now you could change app settings from different pages globally.
+
+![Collage](https://github.com/eurohouse/baron/blob/main/baron.000.14.png?raw=true)
 
 ### 4.0: Accounts and Sessions
 
