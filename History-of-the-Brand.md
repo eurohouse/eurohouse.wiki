@@ -10,7 +10,7 @@ Eurohouse is a fork of a now-discontinued EXPLORER Project which was developed i
 
 Onward to the third version, there was a drastic change on the look-and-feel of the EXPLORER apps, now the GUI elements have been inspired by the Metro UI design language which have been used in Windows 8/8.1/10 at the time. The version 4.0 of the project is a fully-functional web application, which support was ended with the development of a now-defunct WChart web app, a Twitter-like social media with voting function much like in Reddit. The online polls are the one of the promising new web app features.
 
-![Collage](https://github.com/eurohouse/cappuccino/blob/main/cappuccino.003.21.png?raw=true)
+![Collage](https://github.com/eurohouse/baron/blob/main/baron.000.07.png?raw=true)
 
 ### 4.0-4.2: Demise of EXPLORER
 
@@ -30,7 +30,7 @@ A new Eurohouse web app was introduced with an elegant, macOS-esque design and d
 
 Second version was introduced with all-dark, elegant design, with some new icons and avatars. The app had multiple menus, each of them has built and designed uniquely. Third version was introduced with a simpler design and improved UI, more similar menus and simpler navigation. Now you could easily change current avatar and color scheme right from welcome screen, in later version it could be done from every page of a web app.
 
-![Collage](https://github.com/eurohouse/baron/blob/main/baron.000.07.png?raw=true)
+![Collage](https://github.com/eurohouse/baron/blob/main/baron.000.09.png?raw=true)
 
 ### 3.0: Adding New Features
 
