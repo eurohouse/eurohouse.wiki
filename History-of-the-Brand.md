@@ -16,6 +16,8 @@ Onward to the third version, there was a drastic change on the look-and-feel of 
 
 Webshop, a fork of WChart, was created as a free, open source web desktop project with its UI style like Ubuntu. The earlier versions of Webshop had just one irreplaceable icon set and didn't allowed custom themes and icon sets. Not long until the Webshop got the PHP script to clone web apps and resources via Git in a web server working directory. Git Package Manager PHP script (get.php) had allowed a web app user to download anything to the server directory, from apps, icons and scripts to music and anything else, using Git components which are already installed on a UNIX-like operating system hosting a web server. Then many new web apps were created, somewhat mimicking Webshop in user interface: WebHSIS (the simplest one), macOS Web (a macOS parody which looked much like Webshop), and the first Eurohouse web app, to name a few.
 
+![Collage](https://github.com/eurohouse/cappuccino/blob/main/cappuccino.003.22.png?raw=true)
+
 ## History of Eurohouse
 
 ### 1.0: A New Brand is Born
