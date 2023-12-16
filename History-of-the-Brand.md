@@ -42,10 +42,18 @@ The third version had many improvements. Now you could change font used in the w
 
 The fourth version had many built-in advantages, such as command palette which also can be used as a complex expressions calculator and an equation solver, automatic dependency installation module which can be triggered if the working directory doesn't have Git-based package manager script file. Because of that feature, you don't need to bother installing all dependencies just for the app to work on your web server. There are also some interesting new features as visual effects to set up brightness, contrast and other image filters to the web desktop. It can be useful if you want to add some vintage flair to your web app look.
 
+![Collage](https://github.com/eurohouse/baron/blob/main/baron.000.15.png?raw=true)
+
 Now every user parameter is synchronized via JSON functions. Every user must have his account to be registered, then log in in order to use the command palette and change user-specific data. If the user haven't logged in yet, the root session is introduced in the app to the user by default. Accounts and sessions make your experience on the web app more private and personalized. Create a unique password to your new account and set up anything you want here within your regitered username so other users would have a hard time accessing to it inentionally or by mistake.
+
+![Collage](https://github.com/eurohouse/baron/blob/main/baron.000.16.png?raw=true)
 
 ### 5.0: Blast From The Past
 
 Starting from the version 5.0, the Eurohouse web app had some drastic improvements in design and functionality: a borderless web UI, less lines of source code, one function that saves the user data, some new functions and menus. In addition to some improvenents in design and functionality, Eurohouse has retrieved some old design elements which were used in other web desktop environments like macOS Web and Webshop. Now within the web app you have two different file managers, one is Eurohouse native with only menu buttons, another is with icons which are dependent on a current icon theme applied for a user. Now you can install more than one icon theme and easily switch between them.
 
+![Collage](https://github.com/eurohouse/eurohouse/blob/main/eurohouse-macintosh.png?raw=true)
+
 Also, the newer versions of Eurohouse web app have also been successfully tested in Mozilla Firefox, which is not based on Blink web browser engine. Since the web app became borderless and more lightweight with fewer GUI elements, it has allowed to be run in Firefox web browser without any major problem. Earlier versions of this web app could only be ran in web browsers built on Blink engine. Now if you try to register the existing account with a new password, the app wouldn't allow you to do that, ensuring that the password of an existing account will stay the same so users will always log in to them without problem.
+
+![Collage](https://github.com/eurohouse/eurohouse/blob/main/eurohouse-modified.png?raw=true)
