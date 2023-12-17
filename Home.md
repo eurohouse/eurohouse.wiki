@@ -15,11 +15,11 @@ Eurohouse web app was built and designed with the latest global UX/UI trends in 
 
 Eurohouse offers you the best and most high quality options for customization. You can customize everything here, from fonts and sound effects to the way your app instance and profile look and feel. In the Preferences settings menu, you can adjust font sizes, radius and colors of various GUI elements. You can name your profile and describe it here, then click on Apply button.
 
-![Collage](https://github.com/eurohouse/eurohouse/blob/main/eurohouse-macintosh.png?raw=true)
+![Collage](https://github.com/eurohouse/baron/blob/main/baron.001.12.png?raw=true)
 
 Some changes will not require reloading a web page, so they will take effect just after some of your profile settings and metadata have just changed. There is also such tool like image filters in the Visual Effects settings menu so you can apply them to add some vintage flair to your app. You can also apply Gloss effect to your app GUI elements from the control panel just above your workspace panel, so your app would look fabulous!
 
-![Collage](https://github.com/eurohouse/eurohouse/blob/main/eurohouse-modified.png?raw=true)
+![Collage](https://github.com/eurohouse/mascarpone/blob/main/mascarpone.000.00.png?raw=true)
 
 ### Everything You Need For Life
 
