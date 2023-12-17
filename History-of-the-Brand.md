@@ -52,8 +52,8 @@ Now every user parameter is synchronized via JSON functions. Every user must hav
 
 Starting from the version 5.0, the Eurohouse web app had some drastic improvements in design and functionality: a borderless web UI, less lines of source code, one function that saves the user data, some new functions and menus. In addition to some improvenents in design and functionality, Eurohouse has retrieved some old design elements which were used in other web desktop environments like macOS Web and Webshop. Now within the web app you have two different file managers, one is Eurohouse native with only menu buttons, another is with icons which are dependent on a current icon theme applied for a user. Now you can install more than one icon theme and easily switch between them.
 
-![Collage](https://github.com/eurohouse/eurohouse/blob/main/eurohouse-macintosh.png?raw=true)
+![Collage](https://github.com/eurohouse/baron/blob/main/baron.000.17.png?raw=true)
 
 Also, the newer versions of Eurohouse web app have also been successfully tested in Mozilla Firefox, which is not based on Blink web browser engine. Since the web app became borderless and more lightweight with fewer GUI elements, it has allowed to be run in Firefox web browser without any major problem. Earlier versions of this web app could only be ran in web browsers built on Blink engine. Now if you try to register the existing account with a new password, the app wouldn't allow you to do that, ensuring that the password of an existing account will stay the same so users will always log in to them without problem.
 
-![Collage](https://github.com/eurohouse/eurohouse/blob/main/eurohouse-modified.png?raw=true)
+![Collage](https://github.com/eurohouse/baron/blob/main/baron.000.18.png?raw=true)
