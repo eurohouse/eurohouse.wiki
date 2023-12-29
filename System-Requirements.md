@@ -47,7 +47,9 @@ Eurohouse UX/UI is an excellent solution for web hosting! One of its key feature
 Here are the instructions on how to host your own copy of Eurohouse UX/UI source code:
 
 * On your server-side device, open Terminal in your server document root directory and execute the following command:
-* **git clone https://github.com/eurohouse/eurohouse**.
+```
+git clone https://github.com/eurohouse/eurohouse
+```
 * Once clone is completed, make sure the Apache HTTP Server is loaded and working.
 * Move all files located in a newly cloned repository directory to your web server document root directory.
 * Delete repository directory and change mode of your web document root directory to 777 (full access for everyone).
