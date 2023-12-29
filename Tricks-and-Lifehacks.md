@@ -27,5 +27,5 @@ macros back_color: EDE9DA; fore_color: CDCABA; input_color: FCF8E9; back_text_co
 ### Eurohouse Imperial UI
 Execute this command:
 ```
-macros back_color: C0BFC0; fore_color: 605F60; input_color: E5E5E5; back_text_color: FFFFFF; fore_text_color: FFFFFF; input_text_color: 000000; arc_fore_color: 403F40; arc_input_color: D5D5D5; flexo.ttf'0'0'arialuni.ttf; radius: 7; box-shadow: 0; opacity: 60; reload
+macros back_color: C0BFC0; fore_color: 605F60; input_color: E5E5E5; back_text_color: FFFFFF; fore_text_color: FFFFFF; input_text_color: 000000; arc_fore_color: 403F40; arc_input_color: D5D5D5; flexo.ttf'sfprom.ttf'1'arialuni.ttf; radius: 7; box-shadow: 0; opacity: 60; reload
 ```
