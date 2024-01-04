@@ -3,29 +3,29 @@
 ### Apple macOS-Style UI
 Execute this command:
 ```
-macros back_color: C7C7C7; fore_color: 14CAFC; input_color: F7F7F7; back_text_color: FFFFFF; fore_text_color: FFFFFF; input_text_color: 000000; arc_fore_color: 1861EE; arc_input_color: D7D7D7; sfprom.ttf'0'0'arialuni.ttf; radius: 7; box-shadow: 0; opacity: 60; reload
+macros back_color: C7C7C7; fore_color: 14CAFC; input_color: F7F7F7; back_text_color: FFFFFF; fore_text_color: FFFFFF; input_text_color: 000000; arc_fore_color: 1861EE; arc_input_color: D7D7D7; sfprom.ttf 0 0 arialuni.ttf; radius: 7; box-shadow: 0; opacity: 60; reload
 ```
 
 ### Apple GarageBand UI
 Execute this command:
 ```
-macros back_color: C7C7C7; fore_color: DC9D3F; input_color: F7F7F7; back_text_color: FFFFFF; fore_text_color: FFFFFF; input_text_color: 000000; arc_fore_color: C31130; arc_input_color: D7D7D7; sfprom.ttf'0'0'arialuni.ttf; radius: 7; box-shadow: 0; opacity: 60; reload
+macros back_color: C7C7C7; fore_color: DC9D3F; input_color: F7F7F7; back_text_color: FFFFFF; fore_text_color: FFFFFF; input_text_color: 000000; arc_fore_color: C31130; arc_input_color: D7D7D7; sfprom.ttf 0 0 arialuni.ttf; radius: 7; box-shadow: 0; opacity: 60; reload
 ```
 
 ### Apple iTunes UI
 Execute this command:
 ```
-macros back_color: C7C7C7; fore_color: F95B73; input_color: F7F7F7; back_text_color: FFFFFF; fore_text_color: FFFFFF; input_text_color: 000000; arc_fore_color: F9253D; arc_input_color: D7D7D7; sfprom.ttf'0'0'arialuni.ttf; radius: 7; box-shadow: 0; opacity: 60; reload
+macros back_color: C7C7C7; fore_color: F95B73; input_color: F7F7F7; back_text_color: FFFFFF; fore_text_color: FFFFFF; input_text_color: 000000; arc_fore_color: F9253D; arc_input_color: D7D7D7; sfprom.ttf 0 0 arialuni.ttf; radius: 7; box-shadow: 0; opacity: 60; reload
 ```
 
 ### Windows 98 Retro Style UI
 Execute this command:
 ```
-macros back_color: EDE9DA; fore_color: CDCABA; input_color: FCF8E9; back_text_color: 000000; fore_text_color: 000000; input_text_color: 000000; arc_fore_color: CDCABA; arc_input_color: FCF8E9; clacon.ttf'0'0'unifont.ttf; radius: 0; box-shadow: 2; opacity: 255; background: none; reload
+macros back_color: EDE9DA; fore_color: CDCABA; input_color: FCF8E9; back_text_color: 000000; fore_text_color: 000000; input_text_color: 000000; arc_fore_color: CDCABA; arc_input_color: FCF8E9; clacon.ttf 0 0 unifont.ttf; radius: 0; box-shadow: 2; opacity: 255; background: none; reload
 ```
 
 ### Eurohouse Imperial UI
 Execute this command:
 ```
-macros back_color: C0BFC0; fore_color: 605F60; input_color: E5E5E5; back_text_color: FFFFFF; fore_text_color: FFFFFF; input_text_color: 000000; arc_fore_color: 403F40; arc_input_color: D5D5D5; flexo.ttf'sfprom.ttf'1'arialuni.ttf; radius: 7; box-shadow: 0; opacity: 60; reload
+macros back_color: C0BFC0; fore_color: 605F60; input_color: E5E5E5; back_text_color: FFFFFF; fore_text_color: FFFFFF; input_text_color: 000000; arc_fore_color: 403F40; arc_input_color: D5D5D5; flexo.ttf sfprom.ttf 1 arialuni.ttf; radius: 7; box-shadow: 0; opacity: 60; reload
 ```
