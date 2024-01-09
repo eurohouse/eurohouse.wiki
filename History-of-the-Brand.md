@@ -57,3 +57,9 @@ Starting from the version 5.0, the Eurohouse web app had some drastic improvemen
 Also, the newer versions of Eurohouse web app have also been successfully tested in Mozilla Firefox, which is not based on Blink web browser engine. Since the web app became borderless and more lightweight with fewer GUI elements, it has allowed to be run in Firefox web browser without any major problem. Earlier versions of this web app could only be ran in web browsers built on Blink engine. Now if you try to register the existing account with a new password, the app wouldn't allow you to do that, ensuring that the password of an existing account will stay the same so users will always log in to them without problem.
 
 ![Collage](https://github.com/eurohouse/baron/blob/main/baron.000.18.png?raw=true)
+
+### 6.0: 2024 Christmas Update
+
+A new update is coming to the Eurohouse web app prior to 2024 New Year Eve'. An updated, redefined look of web app, new panels, an improved wallpaper engine script with additional options for data rendering, string functions in package repository and wallpaper collection series names, and more is already included in an updated web app. Added font setting for emojis. Twemoji font now is set as default emoji font for every new user in Eurohouse web app. Code was simplified and minified, many outdated functions and operations were removed.
+
+![Collage](https://github.com/eurohouse/baron/blob/main/baron.000.19.png?raw=true)
