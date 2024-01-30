@@ -16,7 +16,7 @@ Webshop, a fork of WChart, was created as a free, open source web desktop projec
 
 ## History of Eurohouse
 
-![Collage](https://github.com/eurohouse/baron/blob/main/baron.000.23a.png?raw=true)
+![Collage](https://github.com/infofintech/metro/blob/main/metro.eurohouse.00.png?raw=true)
 
 ### 1.0: A New Brand is Born
 
