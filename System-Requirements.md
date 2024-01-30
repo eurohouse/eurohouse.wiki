@@ -6,14 +6,14 @@
 * Device Type: Any
 * Platform: Any
 * Connection: Internet
-* Components: Web Browser, HTML5+, CSS3+, JS ES6+
+* Components: Web Browser, HTML5, CSS3, JS ES6
 * Extensions: None
 
 ### Recommended Requirements
 * Device Type: Any
 * Platform: Any
 * Connection: Internet
-* Components: Web Browser, HTML5+, CSS3+, JS ES6+, Blink, V8
+* Components: Web Browser, HTML5, CSS3, JS ES6, Blink, V8
 * Extensions: None
 
 ### Welcome Screen
