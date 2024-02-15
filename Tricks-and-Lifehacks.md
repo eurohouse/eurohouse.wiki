@@ -44,3 +44,21 @@ macros back_color: C0BFC0; fore_color: 605F60; input_color: E5E5E5; back_text_co
 ```
 macros utf0: flexob.ttf; utf1: flexob.ttf; utf2: arialunib.ttf; utf3: ubuntub.ttf; utf4: ubuntub.ttf; utf5: arialunib.ttf; utf6: arialunib.ttf; utf7: nishiki.ttf; utf8: arialunib.ttf; utf9: twemoji.ttf; reload
 ```
+
+### GTA Vice City Menu UI
+GTA Vice City main menu color scheme:
+```
+macros back_color: C0BFC0; fore_color: 19824600; input_color: 1974A580; back_text_color: FC94D6; fore_text_color: FC94D6; input_text_color: 000000; arc_fore_color: 19824600; arc_input_color: 1974A580; radius: 0; box_shadow: 0; gradient_deg: 180; opacity: 64
+```
+GTA Vice City Greetings from color scheme:
+```
+macros back_color: C0BFC0; fore_color: 19824600; input_color: 1974A580; back_text_color: FFFFFF; fore_text_color: FFFFFF; input_text_color: 000000; arc_fore_color: 19824600; arc_input_color: 1974A580; radius: 0; box_shadow: 0; gradient_deg: 180; opacity: 64
+```
+GTA Vice City main menu fonts:
+```
+macros utf0: pricedown.ttf; utf1: pricedown.ttf; utf2: arialunib.ttf; utf3: arialunib.ttf; utf4: pricedown.ttf; utf5: arialunib.ttf; utf6: arialunib.ttf; utf7: nishiki.ttf; utf8: arialunib.ttf; utf9: seguiemj.ttf; reload
+```
+GTA Vice City Greetings from fonts:
+```
+macros utf0: rage.otf; utf1: housescript.otf; utf2: arialuni.ttf; utf3: housescript.otf; utf4: rage.otf; utf5: arialuni.ttf; utf6: arialuni.ttf; utf7: arialuni.ttf; utf8: arialuni.ttf; utf9: seguiemj.ttf; reload
+```
