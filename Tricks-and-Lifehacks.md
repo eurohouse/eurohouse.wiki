@@ -38,6 +38,24 @@ Eurohouse Imperial fonts:
 macros utf0: flexob.ttf; utf1: flexob.ttf; utf2: arialunib.ttf; utf3: ubuntub.ttf; utf4: ubuntub.ttf; utf5: arialunib.ttf; utf6: arialunib.ttf; utf7: nishiki.ttf; utf8: arialunib.ttf; utf9: twemoji.ttf; reload
 ```
 
+### Date/time formats
+Standard ISO 8601 date/time format:
+```
+macros date_format: Y-m-d; time_format: H:i:s
+```
+European-style date/time format:
+```
+macros date_format: d.m.y; time_format: H:i
+```
+American-style date/time format:
+```
+macros date_format: m/d/y; time_format: g:i a
+```
+Japanese-style date/time format:
+```
+macros date_format: Y年m月d日; time_format: H時i分s秒
+```
+
 ### GTA Vice City Menu UI
 GTA Vice City main menu color scheme:
 ```
