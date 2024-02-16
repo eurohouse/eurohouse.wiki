@@ -45,11 +45,11 @@ macros date_format: Y-m-d; time_format: H:i:s
 ```
 European-style date/time format:
 ```
-macros date_format: d.m.y; time_format: H:i
+macros date_format: D j M H:i; time_format: D j M H:i
 ```
 American-style date/time format:
 ```
-macros date_format: m/d/y; time_format: g:i a
+macros date_format: M j g:i A; time_format: M j g:i A
 ```
 Japanese-style date/time format:
 ```
