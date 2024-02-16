@@ -15,7 +15,7 @@ macros back_color: C7C7C7; fore_color: F95B73; input_color: F7F7F7; back_text_co
 ```
 macOS San Francisco fonts:
 ```
-macros utf0: sfprom.ttf; utf1: sfprom.ttf; utf2: arialuni.ttf; utf3: sfprom.ttf; utf4: sfprom.ttf; utf5: sfprom.ttf; utf6: arialuni.ttf; utf7: arialuni.ttf; utf8: arialuni.ttf; utf9: appemoji.ttf; reload
+macros font_ascii: sfprom.ttf; font_latin: sfprom.ttf; font_phone: arialuni.ttf; font_greek: sfprom.ttf; font_cyril: sfprom.ttf; font_arabi: sfprom.ttf; font_korea: arialuni.ttf; font_china: arialuni.ttf; font_other: arialuni.ttf; font_emoji: appemoji.ttf; reload
 ```
 
 ### Windows 98 Retro Style UI
@@ -25,7 +25,7 @@ macros back_color: EDE9DA; fore_color: CDCABA; input_color: FCF8E9; back_text_co
 ```
 Classic console fonts:
 ```
-macros utf0: clacon.ttf; utf1: clacon.ttf; utf2: clacon.ttf; utf3: clacon.ttf; utf4: clacon.ttf; utf5: unifont.ttf; utf6: unifont.ttf; utf7: unifont.ttf; utf8: unifont.ttf; utf9: seguiemj.ttf; reload
+macros font_ascii: clacon.ttf; font_latin: clacon.ttf; font_phone: clacon.ttf; font_greek: clacon.ttf; font_cyril: clacon.ttf; font_arabi: unifont.ttf; font_korea: unifont.ttf; font_china: unifont.ttf; font_other: unifont.ttf; font_emoji: seguiemj.ttf; reload
 ```
 
 ### Eurohouse Imperial UI
@@ -35,7 +35,7 @@ macros back_color: C0BFC0; fore_color: 605F60; input_color: E5E5E5; back_text_co
 ```
 Eurohouse Imperial fonts:
 ```
-macros utf0: flexob.ttf; utf1: flexob.ttf; utf2: arialunib.ttf; utf3: ubuntub.ttf; utf4: ubuntub.ttf; utf5: arialunib.ttf; utf6: arialunib.ttf; utf7: nishiki.ttf; utf8: arialunib.ttf; utf9: twemoji.ttf; reload
+macros font_ascii: flexob.ttf; font_latin: flexob.ttf; font_phone: arialunib.ttf; font_greek: ubuntub.ttf; font_cyril: ubuntub.ttf; font_arabi: arialunib.ttf; font_korea: arialunib.ttf; font_china: nishiki.ttf; font_other: arialunib.ttf; font_emoji: twemoji.ttf; reload
 ```
 
 ### Date/time formats
@@ -67,9 +67,9 @@ macros back_color: C0BFC0; fore_color: 19824600; input_color: 1974A580; back_tex
 ```
 GTA Vice City main menu fonts:
 ```
-macros utf0: pricedown.ttf; utf1: pricedown.ttf; utf2: arialunib.ttf; utf3: arialunib.ttf; utf4: pricedown.ttf; utf5: arialunib.ttf; utf6: arialunib.ttf; utf7: nishiki.ttf; utf8: arialunib.ttf; utf9: seguiemj.ttf; reload
+macros font_ascii: pricedown.ttf; font_latin: pricedown.ttf; font_phone: arialunib.ttf; font_greek: arialunib.ttf; font_cyril: pricedown.ttf; font_arabi: arialunib.ttf; font_korea: arialunib.ttf; font_china: nishiki.ttf; font_other: arialunib.ttf; font_emoji: seguiemj.ttf; reload
 ```
 GTA Vice City Greetings from fonts:
 ```
-macros utf0: rage.otf; utf1: housescript.otf; utf2: arialuni.ttf; utf3: housescript.otf; utf4: rage.otf; utf5: arialuni.ttf; utf6: arialuni.ttf; utf7: arialuni.ttf; utf8: arialuni.ttf; utf9: seguiemj.ttf; reload
+macros font_ascii: rage.otf; font_latin: housescript.otf; font_phone: arialuni.ttf; font_greek: housescript.otf; font_cyril: rage.otf; font_arabi: arialuni.ttf; font_korea: arialuni.ttf; font_china: arialuni.ttf; font_other: arialuni.ttf; font_emoji: seguiemj.ttf; reload
 ```
