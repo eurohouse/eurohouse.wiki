@@ -1,6 +1,6 @@
 ## Apple macOS-Style UI
-### macOS default color scheme:
 ![Collage](https://github.com/eurohouse/eurohouse/blob/main/eurohouse-macos.png?raw=true)
+### macOS default color scheme:
 ```
 macros back_color: C7C7C7; fore_color: 14CAFC; input_color: F7F7F7; back_text_color: FFFFFF; fore_text_color: FFFFFF; input_text_color: 000000; arc_fore_color: 1861EE; arc_input_color: D7D7D7; radius: 7; box_shadow: 0; gradient_deg: 180; opacity: 64
 ```
