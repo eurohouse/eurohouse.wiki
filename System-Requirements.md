@@ -1,7 +1,5 @@
 ## Client Side (Frontend)
 
-![Collage](https://github.com/eurohouse/baron/blob/main/baron.002.08.png?raw=true)
-
 ### Minimal Requirements
 * Device Type: Any
 * Platform: Any
@@ -21,8 +19,6 @@
 After the package installation is completed, the app user interface with welcome screen will show up. Clicking on user avatar will prompt you to the main menu which you can set up by clicking Expand/Collapse button to adjust the menu elements as you wish to. You can also hide the avatar from the main menu and welcome screen, so to switch between these menus you can click on Escape button. You can define whether the main menu is being introduced with icons like in macOS-like web desktop or with the Eurohouse default menu button list. You can set up any wallpaper within the app, just install any wallpaper collection via Git and switch it with the Live Wallpaper Collection switcher on the top of the app screen. Wallpaper collections made by Eurohouse are specially designed for the app for the better app usage experience.
 
 ## Server Side (Backend)
-
-![Collage](https://github.com/eurohouse/baron/blob/main/baron.002.11.png?raw=true)
 
 Eurohouse UX/UI is an excellent solution for web hosting! One of its key features is that this app can download packages even without third-party components.
 
