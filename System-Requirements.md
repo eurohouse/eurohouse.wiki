@@ -33,9 +33,9 @@ Eurohouse UX/UI is an excellent solution for web hosting! One of its key feature
 * Components: Git, Web Server, PHP, Text Editor, Terminal
 * Extensions: PHP Apache, PHP Multibyte String, PHP Iconv, PHP BCMath
 
-### Recommended Requirements (Benchmark)
-* Device Type: Desktop
-* Platform: Ubuntu 23.04
+### Recommended Requirements
+* Device Type: Any
+* Platform: Linux
 * Connection: Internet
 * Components: Git, Apache HTTP Server, PHP, MySQL
 * Extensions: PHP Apache, PHP MBString, PHP GD, PHP Iconv, PHP BCMath, PHP Imagick
