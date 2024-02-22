@@ -1,3 +1,34 @@
+## Apple macOS
+```
+macros alarm_sound: iphone_tune.wav; reload
+```
+```
+macros ticking_sound: sfx_timer.wav; reload
+```
+```
+macros background_sound: sfx_vinyl.wav; reload
+```
+```
+macros focus_sound: macos_mouse.wav; reload
+```
+```
+macros type_sound: macos_keyboard.wav; reload
+```
+```
+macros error_sound: macos_ding.wav; reload
+```
+```
+macros notify_sound: macos_notify.wav; reload
+```
+```
+macros bind_sound: macos_infobar.wav; reload
+```
+```
+macros hit_sound: macos_popup.wav; reload
+```
+```
+macros suffer_sound: macos_popup.wav; reload
+```
 ## Windows XP
 ```
 macros alarm_sound: winxp_ringin.wav; reload
@@ -24,10 +55,10 @@ macros notify_sound: winxp_notify.wav; reload
 macros bind_sound: winxp_infobar.wav; reload
 ```
 ```
-macros hit_sound: winxp_recycle.wav; reload
+macros hit_sound: winxp_popup.wav; reload
 ```
 ```
-macros suffer_sound: winxp_restore.wav; reload
+macros suffer_sound: winxp_popup.wav; reload
 ```
 ## GTA Vice City
 ```
