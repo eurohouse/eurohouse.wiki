@@ -29,7 +29,7 @@ macros back_color: C0BFC0; fore_color: 605F60; input_color: E5E5E5; back_text_co
 ```
 macros back_color: 8D95A7; fore_color: 4D5567; input_color: DDE5F7; back_text_color: FFFFFF; fore_text_color: FFFFFF; input_text_color: 000000; arc_fore_color: 0D1527; arc_input_color: EDF5F7; radius: 7; box_shadow: 0; gradient_deg: 180; opacity: 64
 ```
-## GTA Vice City Menu UI
+## GTA Vice City
 ### Main Menu
 ```
 macros back_color: C0BFC0; fore_color: 19824600; input_color: 1974A580; back_text_color: FC94D6; fore_text_color: FC94D6; input_text_color: 000000; arc_fore_color: 19824600; arc_input_color: 1974A580; radius: 0; box_shadow: 0; gradient_deg: 180; opacity: 64
