@@ -1,41 +1,31 @@
 ## Windows XP
-### Timeout
 ```
 macros alarm_sound: winxp_ringin.wav; reload
 ```
-### Timer
 ```
 macros ticking_sound: clock.wav; reload
 ```
-### Background
 ```
 macros background_sound: winxp_install.wav; reload
 ```
-### Focus
 ```
 macros focus_sound: winxp_start.wav; reload
 ```
-### Typing
 ```
 macros type_sound: sfx_keyboard.wav; reload
 ```
-### Error
 ```
 macros error_sound: winxp_ding.wav; reload
 ```
-### Notify
 ```
 macros notify_sound: winxp_notify.wav; reload
 ```
-### Bind
 ```
 macros bind_sound: winxp_infobar.wav; reload
 ```
-### Hit
 ```
 macros hit_sound: winxp_recycle.wav; reload
 ```
-### Suffer
 ```
 macros suffer_sound: winxp_restore.wav; reload
 ```
