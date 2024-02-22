@@ -1,7 +1,11 @@
 ## Apple macOS
-### San Francisco
+### San Francisco Pro
 ```
 macros font_ascii: sfprom.ttf; font_latin: sfprom.ttf; font_phone: arialuni.ttf; font_greek: sfprom.ttf; font_cyril: sfprom.ttf; font_arabi: sfprom.ttf; font_korea: arialuni.ttf; font_china: arialuni.ttf; font_other: arialuni.ttf; font_emoji: appemoji.ttf; reload
+```
+### San Francisco Mono
+```
+macros font_ascii: sfmono.ttf; font_latin: sfmono.ttf; font_phone: arialuni.ttf; font_greek: sfmono.ttf; font_cyril: sfmono.ttf; font_arabi: sfmono.ttf; font_korea: arialuni.ttf; font_china: arialuni.ttf; font_other: arialuni.ttf; font_emoji: appemoji.ttf; reload
 ```
 ## Ubuntu
 ```
