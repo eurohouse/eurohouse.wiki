@@ -53,24 +53,6 @@ macros font_ascii: flexo.ttf; font_latin: flexo.ttf; font_phone: arialuni.ttf; f
 ```
 macros font_ascii: flexob.ttf; font_latin: flexob.ttf; font_phone: arialunib.ttf; font_greek: ubuntub.ttf; font_cyril: ubuntub.ttf; font_arabi: arialunib.ttf; font_korea: arialunib.ttf; font_china: arialunib.ttf; font_other: arialunib.ttf; font_emoji: twemoji.ttf; reload
 ```
-## Date/time formats
-### Standard ISO 8601 date/time format:
-```
-macros date_format: Y-m-d; time_format: H:i:s
-```
-### European-style date/time format:
-```
-macros date_format: D j M H:i; time_format: D j M H:i
-```
-### American-style date/time format:
-```
-macros date_format: M j g:i A; time_format: M j g:i A
-```
-### Japanese-style date/time format:
-```
-macros date_format: Y年m月d日; time_format: H時i分s秒
-```
-
 ## GTA Vice City Menu UI
 ### GTA Vice City main menu color scheme:
 ```
