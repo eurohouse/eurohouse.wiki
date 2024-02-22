@@ -47,11 +47,11 @@ macros back_color: 8D95A7; fore_color: 4D5567; input_color: DDE5F7; back_text_co
 ```
 ### Eurohouse Imperial fonts:
 ```
-macros font_ascii: flexob.ttf; font_latin: flexob.ttf; font_phone: arialunib.ttf; font_greek: ubuntub.ttf; font_cyril: ubuntub.ttf; font_arabi: arialunib.ttf; font_korea: arialunib.ttf; font_china: nishiki.ttf; font_other: arialunib.ttf; font_emoji: twemoji.ttf; reload
+macros font_ascii: flexo.ttf; font_latin: flexo.ttf; font_phone: arialuni.ttf; font_greek: ubuntu.ttf; font_cyril: ubuntu.ttf; font_arabi: arialuni.ttf; font_korea: arialuni.ttf; font_china: arialuni.ttf; font_other: arialuni.ttf; font_emoji: twemoji.ttf; reload
 ```
 ### Eurohouse Commando fonts:
 ```
-macros font_ascii: flexo.ttf; font_latin: flexo.ttf; font_phone: arialuni.ttf; font_greek: ubuntu.ttf; font_cyril: ubuntu.ttf; font_arabi: arialuni.ttf; font_korea: arialuni.ttf; font_china: nishiki.ttf; font_other: arialuni.ttf; font_emoji: twemoji.ttf; reload
+macros font_ascii: flexob.ttf; font_latin: flexob.ttf; font_phone: arialunib.ttf; font_greek: ubuntub.ttf; font_cyril: ubuntub.ttf; font_arabi: arialunib.ttf; font_korea: arialunib.ttf; font_china: arialunib.ttf; font_other: arialunib.ttf; font_emoji: twemoji.ttf; reload
 ```
 ## Date/time formats
 ### Standard ISO 8601 date/time format:
