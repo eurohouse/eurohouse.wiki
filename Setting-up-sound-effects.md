@@ -30,43 +30,33 @@ macros hit_sound: winxp_recycle.wav; reload
 macros suffer_sound: winxp_restore.wav; reload
 ```
 ## GTA Vice City
-### Timeout
 ```
 macros alarm_sound: gtavc_countdown.wav; reload
 ```
-### Timer
 ```
 macros ticking_sound: gtavc_timer.wav; reload
 ```
-### Background
 ```
 macros background_sound: gtavc_intro.wav; reload
 ```
-### Focus
 ```
 macros focus_sound: gtavc_scroll.wav; reload
 ```
-### Typing
 ```
 macros type_sound: gtavc_notify; reload
 ```
-### Error
 ```
 macros error_sound: gtavc_notify.wav; reload
 ```
-### Notify
 ```
 macros notify_sound: gtavc_wakeup.wav; reload
 ```
-### Bind
 ```
 macros bind_sound: gtavc_pickup.wav; reload
 ```
-### Hit
 ```
 macros hit_sound: gtavc_punch.wav; reload
 ```
-### Suffer
 ```
 macros suffer_sound: gtavc_scream.wav; reload
 ```
