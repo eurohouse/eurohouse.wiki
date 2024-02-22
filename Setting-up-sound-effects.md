@@ -5,7 +5,7 @@ macros alarm_sound: winxp_ringin.wav; reload
 ```
 ### Timer
 ```
-macros ticking_sound: win2k_timer.wav; reload
+macros ticking_sound: clock.wav; reload
 ```
 ### Background
 ```
@@ -17,27 +17,27 @@ macros focus_sound: winxp_start.wav; reload
 ```
 ### Typing
 ```
-macros ticking_sound: sfx_keyboard.wav; reload
+macros type_sound: sfx_keyboard.wav; reload
 ```
 ### Error
 ```
-macros ticking_sound: winxp_ding.wav; reload
+macros error_sound: winxp_ding.wav; reload
 ```
 ### Notify
 ```
-macros ticking_sound: win2k_notify.wav; reload
+macros notify_sound: winxp_notify.wav; reload
 ```
 ### Bind
 ```
-macros ticking_sound: winxp_infobar.wav; reload
+macros bind_sound: winxp_infobar.wav; reload
 ```
 ### Hit
 ```
-macros ticking_sound: winxp_recycle.wav; reload
+macros hit_sound: winxp_recycle.wav; reload
 ```
 ### Suffer
 ```
-macros ticking_sound: winxp_restore.wav; reload
+macros suffer_sound: winxp_restore.wav; reload
 ```
 ## GTA Vice City
 ### Timeout
@@ -58,25 +58,25 @@ macros focus_sound: gtavc_scroll.wav; reload
 ```
 ### Typing
 ```
-macros ticking_sound: sfx_keyboard.wav; reload
+macros type_sound: gtavc_notify; reload
 ```
 ### Error
 ```
-macros ticking_sound: gtavc_notify.wav; reload
+macros error_sound: gtavc_notify.wav; reload
 ```
 ### Notify
 ```
-macros ticking_sound: gtavc_wakeup.wav; reload
+macros notify_sound: gtavc_wakeup.wav; reload
 ```
 ### Bind
 ```
-macros ticking_sound: gtavc_pickup.wav; reload
+macros bind_sound: gtavc_pickup.wav; reload
 ```
 ### Hit
 ```
-macros ticking_sound: gtavc_punch.wav; reload
+macros hit_sound: gtavc_punch.wav; reload
 ```
 ### Suffer
 ```
-macros ticking_sound: gtavc_scream.wav; reload
+macros suffer_sound: gtavc_scream.wav; reload
 ```
