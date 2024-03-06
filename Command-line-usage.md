@@ -11,7 +11,7 @@ macros date_format: M j; time_format: g:i A
 ```
 macros date_format: Y年m月d日; time_format: H時i分s秒
 ```
-### Git-based package manager (examples)
+### Git-based package manager
 ```
 get -i https://github.com/infofintech/system https://github.com/eurohouse/eurohouse>main
 ```
