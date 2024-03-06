@@ -9,6 +9,8 @@ Welcome to the Eurohouse UX/UI Official GitHub wiki! Eurohouse is a powerful all
 ### Elegance Personified
 Eurohouse web app was built and designed with the latest global UX/UI trends in mind. The default Eurohouse UX/UI look and feel was inspired by both Microsoft Fluent Design System and Apple macOS color scheme, to create an elegant and refined blend which will look modern and fashionable on any device, no matter what client side's operating system and browser you use. If you want some more, you can adjust your look-and-feel in the way you want, Eurohouse has a built-in tools for customization which gives you some freedom of artistry and expression in this app.
 
+![Collage](https://github.com/eurohouse/mascarpone/blob/main/mascarpone.000.00.png?raw=true)
+
 ### Fine-Tuning and Customization
 
 Eurohouse offers you the best and most high quality options for customization. You can customize everything here, from fonts and sound effects to the way your app instance and profile look and feel. In the Preferences settings menu, you can adjust font sizes, radius and colors of various GUI elements. You can name your profile and describe it here, then click on Apply button.
