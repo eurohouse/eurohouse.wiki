@@ -1,6 +1,6 @@
 ## The Concept of Eurohouse
 
-![Collage](https://github.com/eurohouse/baron/blob/main/baron.001.19.png?raw=true)
+![Collage](https://github.com/eurohouse/baron/blob/main/baron.000.17.png?raw=true)
 
 By the time EXPLORER Project, which first standalone Win32 version was created in July 4, 2014, has found its way to the web as a new platform, another ambitious project was on the way. It was called Eurohouse. Unlike EXPLORER which was a globalized project with a unified style, Eurohouse was a promising European IT solution which was aimed to make web apps and tools more accessible for everyone, considering how web-based and cloud versions of popular software are becoming popular nowadays.
 
