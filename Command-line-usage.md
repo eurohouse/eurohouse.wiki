@@ -1,31 +1,29 @@
-## Command line usage
+## Date/time formats
 
-### Date/time formats
-
-#### ISO 8601
+### ISO 8601
 ```
 macros date_format: Y-m-d; time_format: H:i:s
 ```
-#### European
+### European
 ```
 macros date_format: d.m.Y; time_format: H:i:s
 ```
-#### American
+### American
 ```
 macros date_format: n/j/Y; time_format: g:i:s A
 ```
-#### Japanese
+### Japanese
 ```
 macros date_format: Y年m月d日; time_format: H時i分s秒
 ```
 
-### Git-based package manager
+## Git-based package manager
 
-#### Installation
+### Installation
 ```
 get -i https://github.com/infofintech/system https://github.com/eurohouse/eurohouse>main
 ```
-#### Replacement
+### Replacement
 ```
 get snake -r infofintech/tetris infofintech/pong
 ```
@@ -38,7 +36,7 @@ get retro 2012 -p https://github.com/eurohouse/botticelli>main eurohouse/orchest
 ```
 get osx metro -m eurohouse/baron>main eurohouse/cappuccino eurohouse/nestor>main https://github.com/eurohouse/boheme
 ```
-#### Uninstallation
+### Uninstallation
 ```
 get -d monopoly osx metro tetris flicker rollercoaster snake bomberman
 ```
