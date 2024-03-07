@@ -1,4 +1,6 @@
-## Apple macOS
+## Setting up sound effects
+
+### Apple macOS
 ```
 macros alarm_sound: iphone_tune.wav; reload
 ```
@@ -29,7 +31,7 @@ macros hit_sound: macos_popup.wav; reload
 ```
 macros suffer_sound: macos_popup.wav; reload
 ```
-## Windows XP
+### Windows XP
 ```
 macros alarm_sound: winxp_ringin.wav; reload
 ```
@@ -60,7 +62,7 @@ macros hit_sound: winxp_popup.wav; reload
 ```
 macros suffer_sound: winxp_popup.wav; reload
 ```
-## GTA Vice City
+### GTA Vice City
 ```
 macros alarm_sound: gtavc_countdown.wav; reload
 ```
