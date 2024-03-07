@@ -1,3 +1,5 @@
+![macOS](https://github.com/infofintech/osx/blob/main/osx.2017.00.png?raw=true)
+
 ## Apple macOS styling tutorial
 
 ### Styling and interface
