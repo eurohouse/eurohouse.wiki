@@ -26,7 +26,7 @@ Lock the background image on the specific position to disable changing your back
 
 In many popular IT platforms like Google or Amazon, every user authorized to use their services is just a user, nothing more. Big Tech IT giants are notorious for selling users personal data to third parties for marketing purposes. But that is not the case with Eurohouse, an advanced web desktop environment and feature-rich web-based IT platform and ecosystem. In Eurohouse, you own your account, your personalized web app settings and everything you see there, not the company nor the admin of web server in which the app is running. Every account you want to access is protected by the password that should be only known by its owner and no one else.
 
-№№№ Your Personal Comfort Zone
+### Your Personal Comfort Zone
 
 Now some disgruntled Twitter and Mastodon frequenters can breathe a sigh of relief. Eurohouse web app does not have a censorship at all. Instead of banning or reporting abusive web app users, users can indulge themselves and freely pursue their desires within the app. For example, if users engage in an aggressive rant in a chat, calling each other names, you always have a choice of either join in a rant or bind to any user in a rant and simply strike him by pressing the Attack button.
 
