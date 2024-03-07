@@ -1,9 +1,6 @@
+![Windows XP](https://github.com/infofintech/metro/blob/main/metro.winxp.00.png?raw=true)
+
 ## Windows XP styling tutorial
-
-### Styling and interface
-```
-
-```
 
 ### Configuring fonts
 ```
