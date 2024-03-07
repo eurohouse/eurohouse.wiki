@@ -12,12 +12,9 @@ macros date_format: D M j; time_format: H:i
 ```
 
 ### Git-based package manager
-
-#### Installation
 ```
 get -i https://github.com/infofintech/system https://github.com/eurohouse/eurohouse>main
 ```
-#### Replacement
 ```
 get snake -r infofintech/tetris infofintech/pong
 ```
@@ -30,7 +27,6 @@ get retro 2012 -p https://github.com/eurohouse/botticelli>main eurohouse/orchest
 ```
 get osx metro -m eurohouse/baron>main eurohouse/cappuccino eurohouse/nestor>main https://github.com/eurohouse/boheme
 ```
-#### Uninstallation
 ```
 get -d monopoly osx metro tetris flicker rollercoaster snake bomberman
 ```
