@@ -1,5 +1,6 @@
-## Date/time formats
+## Command line usage examples
 
+### Date and time formats
 ```
 macros date_format: Y-m-d; time_format: H:i:s
 ```
@@ -10,13 +11,13 @@ macros date_format: d.m.y; time_format: H:i
 macros date_format: D M j; time_format: H:i
 ```
 
-## Git-based package manager
+### Git-based package manager
 
-### Installation
+#### Installation
 ```
 get -i https://github.com/infofintech/system https://github.com/eurohouse/eurohouse>main
 ```
-### Replacement
+#### Replacement
 ```
 get snake -r infofintech/tetris infofintech/pong
 ```
@@ -29,7 +30,7 @@ get retro 2012 -p https://github.com/eurohouse/botticelli>main eurohouse/orchest
 ```
 get osx metro -m eurohouse/baron>main eurohouse/cappuccino eurohouse/nestor>main https://github.com/eurohouse/boheme
 ```
-### Uninstallation
+#### Uninstallation
 ```
 get -d monopoly osx metro tetris flicker rollercoaster snake bomberman
 ```
