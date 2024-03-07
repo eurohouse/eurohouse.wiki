@@ -1,20 +1,13 @@
 ## Date/time formats
 
-### ISO 8601
 ```
 macros date_format: Y-m-d; time_format: H:i:s
 ```
-### European
 ```
-macros date_format: d.m.Y; time_format: H:i:s
+macros date_format: d.m.y; time_format: H:i
 ```
-### American
 ```
-macros date_format: n/j/Y; time_format: g:i:s A
-```
-### Japanese
-```
-macros date_format: Y年m月d日; time_format: H時i分s秒
+macros date_format: D M j; time_format: H:i
 ```
 
 ## Git-based package manager
