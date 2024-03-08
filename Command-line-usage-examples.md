@@ -46,3 +46,11 @@ macros >>; _news_feed
 ```
 macros ~; logout
 ```
+#### Display contents of multiple packages
+```
+macros *botticelli,orchestra
+```
+#### Kiss your account goodbye
+```
+macros good riddance
+```
