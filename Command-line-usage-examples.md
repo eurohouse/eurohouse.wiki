@@ -50,6 +50,10 @@ macros ~; logout
 ```
 macros *botticelli,orchestra,vaudeville
 ```
+#### Unbind other users
+```
+macros &&
+```
 #### Kiss your account goodbye
 ```
 macros good riddance
