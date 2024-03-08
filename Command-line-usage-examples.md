@@ -1,7 +1,5 @@
 ## Command line usage examples
-
 ### Date and time formats
-
 ```
 macros date_format: Y-m-d; time_format: H:i:s
 ```
@@ -11,9 +9,8 @@ macros date_format: d.m.Y; time_format: H:i:s
 ```
 macros date_format: D M j; time_format: H:i:s
 ```
-
 ### Git-based package manager
-
+#### Please run these commands sequentially!
 ```
 get -i https://github.com/infofintech/dice>main
 ```
@@ -32,9 +29,7 @@ get rollercoaster virtualcity -m infofintech/snake infofintech/bomberman>main
 ```
 get -d snake bomberman
 ```
-
 ### Executing macros
-
 #### Adding vintage flair and navigate back
 ```
 macros vintage: 1; sepia: 50; grayscale: 50; back
