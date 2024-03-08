@@ -1,32 +1,49 @@
 ## Command line usage examples
 
 ### Date and time formats
+
 ```
 macros date_format: Y-m-d; time_format: H:i:s
 ```
 ```
-macros date_format: d.m.y; time_format: H:i
+macros date_format: d.m.Y; time_format: H:i:s
 ```
 ```
-macros date_format: D M j; time_format: H:i
+macros date_format: D M j; time_format: H:i:s
 ```
 
 ### Git-based package manager
+
 ```
-get -i https://github.com/infofintech/system https://github.com/eurohouse/eurohouse>main
-```
-```
-get snake -r infofintech/tetris infofintech/pong
+get -i https://github.com/infofintech/dice>main
 ```
 ```
-get pong snake tetris -r https://github.com/infofintech/virtualcity infofintech/rollercoaster infofintech/chess>main
+get dice -r infofintech/tetris infofintech/pong>main
 ```
 ```
-get retro 2012 -p https://github.com/eurohouse/botticelli>main eurohouse/orchestra infofintech/2018>main infofintech/2020
+get pong tetris -r https://github.com/infofintech/mario infofintech/flicker infofintech/chess>main
 ```
 ```
-get osx metro -m eurohouse/baron>main eurohouse/cappuccino eurohouse/nestor>main https://github.com/eurohouse/boheme
+get mario flicker chess -p infofintech/rollercoaster>main infofintech/virtualcity
 ```
 ```
-get -d monopoly osx metro tetris flicker rollercoaster snake bomberman
+get rollercoaster virtualcity -m infofintech/snake infofintech/bomberman>main
+```
+```
+get -d snake bomberman
+```
+
+### Executing macros
+
+#### Adding vintage flair and navigate back
+```
+macros vintage: 1; sepia: 50; grayscale: 50; back
+```
+#### Clear messages and access chat (only works in root account)
+```
+macros >>; _news_feed
+```
+#### Clear your password and log out
+```
+macros ~; logout
 ```
