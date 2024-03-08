@@ -4,6 +4,10 @@
 ```
 macros back_color: EDE9DA; fore_color: CDCABA; input_color: FCF8E9; back_text_color: 000000; fore_text_color: 000000; input_text_color: 000000; arc_fore_color: CDCABA; arc_input_color: FCF8E9; radius: 0; box_shadow: 2; gradient_deg: 180; opacity: 255; background: none
 ```
+OR
+```
+macros back_color: 0000FF; fore_color: 0000FF; input_color: FFFFFF; back_text_color: FFFFFF; fore_text_color: FFFFFF; input_text_color: 000000; arc_fore_color: 0000FF; arc_input_color: FFFFFF; radius: 0; box_shadow: 2; gradient_deg: 180; opacity: 255; background: none
+```
 
 ### Configuring fonts
 ```
