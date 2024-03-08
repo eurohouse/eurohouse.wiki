@@ -48,7 +48,7 @@ macros ~; logout
 ```
 #### Display contents of multiple packages
 ```
-macros *botticelli,orchestra
+macros *botticelli,orchestra,vaudeville
 ```
 #### Kiss your account goodbye
 ```
