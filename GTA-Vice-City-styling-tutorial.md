@@ -8,6 +8,7 @@ macros back_color: C0BFC0; fore_color: 19824680; input_color: 1974A580; back_tex
 ```
 macros font_ascii: pricedown.ttf; font_latin: pricedown.ttf; font_phone: arialunib.ttf; font_greek: arialunib.ttf; font_cyril: pricedown.ttf; font_arabi: arialunib.ttf; font_korea: arialunib.ttf; font_china: nishiki.ttf; font_other: arialunib.ttf; font_emoji: seguiemj.ttf; reload
 ```
+OR
 ```
 macros font_ascii: rage.otf; font_latin: housescript.otf; font_phone: arialuni.ttf; font_greek: housescript.otf; font_cyril: rage.otf; font_arabi: arialuni.ttf; font_korea: arialuni.ttf; font_china: arialuni.ttf; font_other: arialuni.ttf; font_emoji: seguiemj.ttf; reload
 ```
