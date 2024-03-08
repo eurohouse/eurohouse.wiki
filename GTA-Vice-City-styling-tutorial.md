@@ -2,11 +2,11 @@
 
 ### Styling and interface
 ```
-macros back_color: C0BFC0; fore_color: 19824680; input_color: 1974A580; back_text_color: FC94D6; fore_text_color: FC94D6; input_text_color: 000000; arc_fore_color: 19824680; arc_input_color: 1974A580; radius: 0; box_shadow: 0; gradient_deg: 180; opacity: 64
+macros back_color: C0BFC0; fore_color: 198246F0; input_color: 1974A580; back_text_color: FC94D6; fore_text_color: FC94D6; input_text_color: 000000; arc_fore_color: 198246F0; arc_input_color: 1974A580; radius: 0; box_shadow: 0; gradient_deg: 180; opacity: 64
 ```
 ### Configuring fonts
 ```
-macros font_ascii: pricedown.ttf; font_latin: pricedown.ttf; font_phone: arialunib.ttf; font_greek: arialunib.ttf; font_cyril: pricedown.ttf; font_arabi: arialunib.ttf; font_korea: arialunib.ttf; font_china: nishiki.ttf; font_other: arialunib.ttf; font_emoji: seguiemj.ttf; reload
+macros font_ascii: pricedown.ttf; font_latin: pricedown.ttf; font_phone: arialunib.ttf; font_greek: arialunib.ttf; font_cyril: pricedown.ttf; font_arabi: arialunib.ttf; font_korea: arialunib.ttf; font_china: arialunib.ttf; font_other: arialunib.ttf; font_emoji: seguiemj.ttf; reload
 ```
 OR
 ```
