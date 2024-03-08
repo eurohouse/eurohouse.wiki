@@ -1,11 +1,14 @@
 ## Command line usage examples
 ### Date and time formats
+#### ISO 8601
 ```
 macros date_format: Y-m-d; time_format: H:i:s
 ```
+#### European
 ```
 macros date_format: d.m.Y; time_format: H:i:s
 ```
+#### American
 ```
 macros date_format: D M j; time_format: H:i:s
 ```
