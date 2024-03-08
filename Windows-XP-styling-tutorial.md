@@ -4,9 +4,6 @@
 
 ### Configuring fonts
 ```
-macros font_ascii: l_10646.ttf; font_latin: l_10646.ttf; font_phone: times.ttf; font_greek: l_10646.ttf; font_cyril: l_10646.ttf; font_arabi: times.ttf; font_korea: arialuni.ttf; font_china: arialuni.ttf; font_other: arialuni.ttf; font_emoji: seguiemj.ttf; reload
-```
-```
 macros font_ascii: trebucbd.ttf; font_latin: trebucbd.ttf; font_phone: arialunib.ttf; font_greek: trebucbd.ttf; font_cyril: trebucbd.ttf; font_arabi: arialunib.ttf; font_korea: arialunib.ttf; font_china: arialunib.ttf; font_other: arialunib.ttf; font_emoji: seguiemj.ttf; reload
 ```
 
