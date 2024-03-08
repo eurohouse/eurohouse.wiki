@@ -13,7 +13,8 @@ macros date_format: d.m.Y; time_format: H:i:s
 macros date_format: D M j; time_format: H:i:s
 ```
 ### Git-based package manager
-#### Please run these commands in a sequential order
+> [!WARNING]  
+> Please run these commands in a sequential order
 ```
 get -i https://github.com/infofintech/dice>main
 ```
