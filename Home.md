@@ -12,7 +12,7 @@ Eurohouse web app was built and designed with the latest global UX/UI trends in 
 
 ### Fine-Tuning and Customization
 
-Eurohouse offers you the best and most high quality options for customization. You can customize everything here, from fonts and sound effects to the way your app instance and profile look and feel. In the Preferences settings menu, you can adjust font sizes, radius and colors of various GUI elements. You can name your profile and describe it in the Personalization settings menu. Click on Apply button to save any changes you made.
+Eurohouse offers you the best and most high quality options for customization. You can customize everything here, from fonts and sound effects to the way your app instance and profile look and feel. In the Preferences settings menu, you can adjust font sizes, radius and colors of various GUI elements. You can also name your profile and describe it in the Personalization settings menu. Click on Apply button to save any changes you made.
 
 Changing some settings will not require reloading a web page, so they will take effect just after some of your profile settings and metadata have just changed. There is also such tool like image filters in the Visual Effects settings menu so you can apply them to add some vintage flair to your web app user profile. You can also apply Gloss effect to your app GUI elements from the control panel just above your workspace panel, so your app would look fabulous and fashion-forward!
 
@@ -22,6 +22,8 @@ Eurohouse has some built-in features like date & time display, alarm and math ex
 
 Lock the background image on the specific position to disable changing your background image with your current time with Lock button. You can also stroll through all the images in one collection series with Benchmark button, so the app would display the slideshow of all the images in series per one day in 2 minutes. Click the Power button to show/hide the head-up display panels in the web app. The Live Wallpaper Engine which displays background image based on user settings was designed for the Eurohouse web app, the idea was inspired by the Apple macOS dynamic wallpaper option which loads background picture depending on current time on a device.
 
+There is also a timer and alarm in the app which helps users to do some things in time, like cooking for certain amount of time. You can customize sound effects for your app user, customize fonts, GUI elements sizes and colors, everything. This unique feature of Eurohouse web app certainly makes for the web browser alternative of Linux.
+
 ### Your Privacy Safe Haven
 
 In many popular IT platforms like Google or Amazon, every user authorized to use their services is just a user, nothing more. Big Tech IT giants are notorious for selling users personal data to third parties for marketing purposes. But that is not the case with Eurohouse, an advanced web desktop environment and feature-rich web-based IT platform and ecosystem. In Eurohouse, you own your account, your personalized web app settings and everything you see there, not the company nor the admin of web server in which the app is running. Every account you want to access is protected by the password that should be only known by its owner and no one else.
@@ -30,7 +32,7 @@ With Eurohouse, your personal data are always under your control as they are bei
 
 ### Your Personal Comfort Zone
 
-Now some disgruntled Twitter and Mastodon frequenters can breathe a sigh of relief. Eurohouse web app does not have a censorship at all. Instead of banning or reporting abusive web app users, users can indulge themselves and freely pursue their desires within the app. For example, if users engage in an aggressive rant in a chat, calling each other names, you always have a choice of either join in a rant or bind to any user in a rant and simply strike him by pressing the Attack button.
+Now some disgruntled Twitter and Mastodon frequenters can breathe a sigh of relief. Eurohouse web app does not have a censorship at all. Instead of banning or reporting abusive web app users, users can indulge themselves and freely pursue their desires within the app. For example, if users engage in an aggressive rant in a chat, calling each other names, you always have myriad of choices depending on every situation. There are no such things as safe spaces, you simply cannot block or report a person who was being mean to you.
 
 A basic inspiration and working model for Eurohouse web app is an elegant restaurant with comfortable and relaxing environment, for the visitors and clients to enjoy their good time together in an informal and friendly atmosphere. In this working model for the web app, users enjoy their good time with each other, free from any obligations or restrictions. The app enables people to communicate freely without fear of being banned by the service or to face other negative consequences for their actions.
 
