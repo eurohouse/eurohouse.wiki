@@ -13,33 +13,11 @@ OR
 macros font_ascii: rage.otf; font_latin: housescript.otf; font_phone: arialuni.ttf; font_greek: housescript.otf; font_cyril: rage.otf; font_arabi: arialuni.ttf; font_korea: arialuni.ttf; font_china: arialuni.ttf; font_other: arialuni.ttf; font_emoji: seguiemj.ttf; reload
 ```
 ### Setting up sound effects
+Without reloading page
 ```
-macros alarm_sound: gtavc_countdown.wav; reload
+macros alarm_sound: gtavc_countdown.wav; ticking_sound: gtavc_timer.wav; background_sound: gtavc_intro.wav; focus_sound: gtavc_scroll.wav; type_sound: gtavc_notify; error_sound: gtavc_notify.wav; notify_sound: gtavc_wakeup.wav; bind_sound: gtavc_pickup.wav; hit_sound: gtavc_punch.wav; suffer_sound: gtavc_scream.wav
 ```
+With reloading page
 ```
-macros ticking_sound: gtavc_timer.wav; reload
-```
-```
-macros background_sound: gtavc_intro.wav; reload
-```
-```
-macros focus_sound: gtavc_scroll.wav; reload
-```
-```
-macros type_sound: gtavc_notify; reload
-```
-```
-macros error_sound: gtavc_notify.wav; reload
-```
-```
-macros notify_sound: gtavc_wakeup.wav; reload
-```
-```
-macros bind_sound: gtavc_pickup.wav; reload
-```
-```
-macros hit_sound: gtavc_punch.wav; reload
-```
-```
-macros suffer_sound: gtavc_scream.wav; reload
+macros alarm_sound: gtavc_countdown.wav; ticking_sound: gtavc_timer.wav; background_sound: gtavc_intro.wav; focus_sound: gtavc_scroll.wav; type_sound: gtavc_notify; error_sound: gtavc_notify.wav; notify_sound: gtavc_wakeup.wav; bind_sound: gtavc_pickup.wav; hit_sound: gtavc_punch.wav; suffer_sound: gtavc_scream.wav; reload
 ```
