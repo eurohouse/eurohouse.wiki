@@ -13,3 +13,7 @@ macros back_color: 0000FF; fore_color: 0000FF; input_color: FFFFFF; back_text_co
 ```
 macros font_ascii: clacon.ttf; font_latin: clacon.ttf; font_phone: clacon.ttf; font_greek: clacon.ttf; font_cyril: clacon.ttf; font_arabi: unifont.ttf; font_korea: unifont.ttf; font_china: unifont.ttf; font_other: unifont.ttf; font_emoji: seguiemj.ttf; reload
 ```
+OR
+```
+macros font_ascii: ledcalc.ttf; font_latin: ledcalc.ttf; font_phone: clacon.ttf; font_greek: ledcalc.ttf; font_cyril: ledcalc.ttf; font_arabi: unifont.ttf; font_korea: unifont.ttf; font_china: unifont.ttf; font_other: unifont.ttf; font_emoji: seguiemj.ttf; reload
+```
