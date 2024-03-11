@@ -1,14 +1,14 @@
 ## Command line usage examples
 ### Date and time formats
-#### ISO 8601
+ISO 8601
 ```
 macros date_format: Y-m-d; time_format: H:i:s
 ```
-#### European
+European
 ```
 macros date_format: d.m.Y; time_format: H:i:s
 ```
-#### American
+American
 ```
 macros date_format: D M j; time_format: H:i:s
 ```
@@ -34,27 +34,27 @@ get rollercoaster virtualcity -m infofintech/snake infofintech/bomberman>main
 get -d snake bomberman
 ```
 ### Executing macros
-#### Adding vintage flair and navigate back
+Adding vintage flair and navigate back
 ```
 macros vintage: 1; sepia: 50; grayscale: 50; back
 ```
-#### Clear messages and access chat (only works in root account)
+Clear messages and access chat (only works in root account)
 ```
 macros >>; _news_feed
 ```
-#### Clear your password and log out
+Clear your password and log out
 ```
 macros ~; logout
 ```
-#### Display contents of multiple packages
+Display contents of multiple packages
 ```
 macros *botticelli,orchestra,vaudeville
 ```
-#### Unbind other users
+Unbind other users
 ```
 macros &&
 ```
-#### Kiss your account goodbye
+Kiss your account goodbye
 ```
 macros good riddance
 ```
