@@ -25,33 +25,11 @@ macros font_ascii: sfmono.ttf; font_latin: sfmono.ttf; font_phone: arialuni.ttf;
 ```
 
 ### Setting up sound effects
+Without reloading page
 ```
-macros alarm_sound: iphone_tune.wav; reload
+macros alarm_sound: iphone_tune.wav; ticking_sound: sfx_timer.wav; background_sound: sfx_vinyl.wav; focus_sound: macos_mouse.wav; type_sound: macos_keyboard.wav; error_sound: macos_ding.wav; notify_sound: macos_notify.wav; bind_sound: macos_infobar.wav; hit_sound: macos_popup.wav; suffer_sound: macos_popup.wav
 ```
+With reloading page
 ```
-macros ticking_sound: sfx_timer.wav; reload
-```
-```
-macros background_sound: sfx_vinyl.wav; reload
-```
-```
-macros focus_sound: macos_mouse.wav; reload
-```
-```
-macros type_sound: macos_keyboard.wav; reload
-```
-```
-macros error_sound: macos_ding.wav; reload
-```
-```
-macros notify_sound: macos_notify.wav; reload
-```
-```
-macros bind_sound: macos_infobar.wav; reload
-```
-```
-macros hit_sound: macos_popup.wav; reload
-```
-```
-macros suffer_sound: macos_popup.wav; reload
+macros alarm_sound: iphone_tune.wav; ticking_sound: sfx_timer.wav; background_sound: sfx_vinyl.wav; focus_sound: macos_mouse.wav; type_sound: macos_keyboard.wav; error_sound: macos_ding.wav; notify_sound: macos_notify.wav; bind_sound: macos_infobar.wav; hit_sound: macos_popup.wav; suffer_sound: macos_popup.wav; reload
 ```
