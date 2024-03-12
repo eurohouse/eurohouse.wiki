@@ -12,5 +12,5 @@ macros font_ascii: framd.ttf; font_latin: framd.ttf; font_phone: arialuni.ttf; f
 
 ### Setting up sound effects
 ```
-macros alarm_sound: winxp_startup.wav; ticking_sound: winxp_exclamation.wav; background_sound: winxp_install.wav; focus_sound: winxp_menucmd.wav; type_sound: winxp_menucmd.wav; error_sound: winxp_ding.wav; notify_sound: winxp_logon.wav; bind_sound: winxp_infobar.wav; hit_sound: winxp_popup.wav; suffer_sound: winxp_popup.wav
+macros alarm_sound: winxp_ringin.wav; ticking_sound: winxp_exclamation.wav; background_sound: winxp_install.wav; focus_sound: winxp_menucmd.wav; type_sound: winxp_menucmd.wav; error_sound: winxp_ding.wav; notify_sound: winxp_infobar.wav; bind_sound: winxp_minimize.wav; hit_sound: winxp_balloon.wav; suffer_sound: winxp_balloon.wav
 ```
