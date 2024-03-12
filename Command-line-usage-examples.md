@@ -15,6 +15,10 @@ macros date_format: D M j; time_format: H:i:s
 ```
 
 ### Check currently set parameters
+Fonts
+```
+macros font_ascii; font_latin; font_phone; font_greek; font_cyril; font_arabi; font_korea; font_china; font_other; font_emoji; reload
+```
 Sound effects
 ```
 macros alarm_sound; ticking_sound; background_sound; focus_sound; type_sound; error_sound; notify_sound; bind_sound; hit_sound; suffer_sound
