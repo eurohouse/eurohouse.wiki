@@ -1,5 +1,19 @@
 ## Command line usage examples
 
+### Check currently set parameters
+Appearance
+```
+macros back_color; fore_color; input_color; back_text_color; fore_text_color; input_text_color; arc_fore_color; arc_input_color; radius; box_shadow; gradient_deg; mute; gloss; background; opacity
+```
+Fonts
+```
+macros font_ascii; font_latin; font_phone; font_greek; font_cyril; font_arabi; font_korea; font_china; font_other; font_emoji; reload
+```
+Sound effects
+```
+macros alarm_sound; ticking_sound; background_sound; focus_sound; type_sound; error_sound; notify_sound; bind_sound; hit_sound; suffer_sound
+```
+
 ### Date and time formats
 ISO 8601
 ```
@@ -12,16 +26,6 @@ macros date_format: d.m.Y; time_format: H:i:s
 American
 ```
 macros date_format: D M j; time_format: H:i:s
-```
-
-### Check currently set parameters
-Fonts
-```
-macros font_ascii; font_latin; font_phone; font_greek; font_cyril; font_arabi; font_korea; font_china; font_other; font_emoji; reload
-```
-Sound effects
-```
-macros alarm_sound; ticking_sound; background_sound; focus_sound; type_sound; error_sound; notify_sound; bind_sound; hit_sound; suffer_sound
 ```
 
 ### Git-based package manager
