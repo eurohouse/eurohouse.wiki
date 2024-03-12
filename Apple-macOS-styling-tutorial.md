@@ -2,7 +2,7 @@
 
 ### Styling and interface
 ```
-macros back_color: C7C7C7; fore_color: 2D57DD; input_color: F4F4F4; back_text_color: FFFFFF; fore_text_color: FFFFFF; input_text_color: 000000; arc_fore_color: 2D57DD; arc_input_color: F4F4F4; radius: 5; box_shadow: 0; gradient_deg: 180; opacity: 64; mute: 1; gloss: 0; background: osx.2017.00.png
+macros back_color: C7C7C7; fore_color: 2D57DD; input_color: F4F4F4; back_text_color: FFFFFF; fore_text_color: FFFFFF; input_text_color: 000000; arc_fore_color: 2D57DD; arc_input_color: F4F4F4; radius: 5; box_shadow: 0; gradient_deg: 180; mute: 1; gloss: 0; background: osx.2017.00.png; opacity: 64
 ```
 
 ### Configuring fonts
