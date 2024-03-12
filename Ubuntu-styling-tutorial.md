@@ -1,5 +1,3 @@
-![Ubuntu](https://github.com/infofintech/metro/blob/main/metro.ubuntu.00.png?raw=true)
-
 ## Ubuntu styling tutorial
 
 ### Styling and interface
