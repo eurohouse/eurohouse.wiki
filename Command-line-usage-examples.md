@@ -1,4 +1,5 @@
 ## Command line usage examples
+
 ### Date and time formats
 ISO 8601
 ```
@@ -12,6 +13,13 @@ American
 ```
 macros date_format: D M j; time_format: H:i:s
 ```
+
+### Check currently set parameters
+Sound effects
+```
+macros alarm_sound; ticking_sound; background_sound; focus_sound; type_sound; error_sound; notify_sound; bind_sound; hit_sound; suffer_sound
+```
+
 ### Git-based package manager
 > [!NOTE]  
 > Please run these commands in a sequential order
