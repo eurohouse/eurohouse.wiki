@@ -7,7 +7,7 @@ macros back_color: C7C7C7; fore_color: 2D57DD; input_color: F4F4F4; back_text_co
 
 ### Configuring fonts
 ```
-macros font_ascii: sfprom.ttf; font_latin: sfprom.ttf; font_phone: arialuni.ttf; font_greek: sfprom.ttf; font_cyril: sfprom.ttf; font_arabi: sfprom.ttf; font_korea: arialuni.ttf; font_china: arialuni.ttf; font_other: arialuni.ttf; font_emoji: appemoji.ttf; reload
+macros font_ascii: sfprom.ttf; font_latin: sfprom.ttf; font_phone: arialuni.ttf; font_greek: sfprom.ttf; font_cyril: sfprom.ttf; font_arabi: arialuni.ttf; font_korea: arialuni.ttf; font_china: arialuni.ttf; font_other: arialuni.ttf; font_emoji: appemoji.ttf; reload
 ```
 
 ### Setting up sound effects
