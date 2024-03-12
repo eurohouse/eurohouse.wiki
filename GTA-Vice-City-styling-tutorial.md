@@ -2,7 +2,7 @@
 
 ### Styling and interface
 ```
-macros back_color: C0BFC0; fore_color: 198246F0; input_color: 1974A580; back_text_color: FC94D6; fore_text_color: FC94D6; input_text_color: 000000; arc_fore_color: 198246F0; arc_input_color: 1974A580; radius: 0; box_shadow: 0; gradient_deg: 180; mute: 0; opacity: 64
+macros back_color: C0BFC0; fore_color: 198246F0; input_color: 1974A580; back_text_color: FC94D6; fore_text_color: FC94D6; input_text_color: 000000; arc_fore_color: 198246F0; arc_input_color: 1974A580; radius: 0; box_shadow: 0; gradient_deg: 180; mute: 0; gloss: 0; background: metro.gtavc.00.png; opacity: 64
 ```
 
 ### Configuring fonts
