@@ -2,7 +2,7 @@
 
 ### Styling and interface
 ```
-macros back_color: C6C6C6; fore_color: 0E8420; input_color: F7F7F7; back_text_color: FFFFFF; fore_text_color: FFFFFF; input_text_color: 000000; arc_fore_color: 0E8420; arc_input_color: F7F7F7; radius: 5; box_shadow: 0; gradient_deg: 180; opacity: 64
+macros back_color: C6C6C6; fore_color: 0E8420; input_color: F7F7F7; back_text_color: FFFFFF; fore_text_color: FFFFFF; input_text_color: 000000; arc_fore_color: 0E8420; arc_input_color: F7F7F7; radius: 5; box_shadow: 0; gradient_deg: 180; mute: 1; gloss: 0; background: metro.ubuntu.00.png; opacity: 64
 ```
 
 ### Configuring fonts
