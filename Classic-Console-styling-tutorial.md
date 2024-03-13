@@ -12,5 +12,5 @@ macros font_ascii: ledcalc.ttf; font_latin: ledcalc.ttf; font_phone: clacon.ttf;
 
 ### Setting up sound effects
 ```
-macros alarm_sound: gtavc_countdown.wav; ticking_sound: gtavc_timer.wav; background_sound: gtavc_intro.wav; focus_sound: gtavc_scroll.wav; type_sound: gtavc_notify.wav; error_sound: gtavc_notify.wav; notify_sound: gtavc_wakeup.wav; bind_sound: gtavc_pickup.wav; hit_sound: gtavc_punch.wav; suffer_sound: gtavc_scream.wav
+macros alarm_sound: rtcw_completed.wav; ticking_sound: sfx_stopwatch.wav; background_sound: rtcw_action.wav; focus_sound: rtcw_wood1.wav; type_sound: rtcw_flesh1.wav; error_sound: rtcw_clank1.wav; notify_sound: rtcw_doorclose.wav; bind_sound: rtcw_miss0.wav; hit_sound: rtcw_hit2.wav; suffer_sound: rtcw_dead2.wav
 ```
