@@ -7,10 +7,10 @@ macros back_color: C0BFC0; fore_color: 605F60; input_color: E5E5E5; back_text_co
 
 ### Configuring fonts
 ```
-macros font_ascii: flexo.ttf; font_latin: flexo.ttf; font_phone: arialuni.ttf; font_greek: ubuntu.ttf; font_cyril: ubuntu.ttf; font_arabi: arialuni.ttf; font_korea: arialuni.ttf; font_china: arialuni.ttf; font_other: arialuni.ttf; font_emoji: twemoji.ttf; reload
+macros font_ascii: flexo.ttf; font_latin: flexo.ttf; font_phone: l_10646.ttf; font_greek: adgro.otf; font_cyril: ubuntu.ttf; font_arabi: jannalt.ttf; font_korea: binggrae.ttf; font_china: arialuni.ttf; font_other: arialuni.ttf; font_emoji: twemoji.ttf; reload
 ```
 
 ### Setting up sound effects
 ```
-macros alarm_sound: iphone_tune.wav; ticking_sound: sfx_timer.wav; background_sound: sfx_vinyl.wav; focus_sound: macos_mouse.wav; type_sound: macos_keyboard.wav; error_sound: macos_ding.wav; notify_sound: macos_notify.wav; bind_sound: macos_infobar.wav; hit_sound: macos_popup.wav; suffer_sound: macos_popup.wav
+macros alarm_sound: iphone_tune.wav; ticking_sound: sfx_timer.wav; background_sound: sfx_vinyl.wav; focus_sound: macos_mouse.wav; type_sound: macos_keyboard.wav; error_sound: macos_ding.wav; notify_sound: macos_notify.wav; bind_sound: macos_infobar.wav; hit_sound: macos_keyboard.wav; suffer_sound: macos_popup.wav
 ```
