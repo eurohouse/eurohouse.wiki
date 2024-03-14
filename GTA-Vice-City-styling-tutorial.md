@@ -7,7 +7,7 @@ macros back_color: C0BFC0; fore_color: 198246F0; input_color: 1974A580; back_tex
 
 ### Configuring fonts
 ```
-macros font_ascii: pricedown.ttf; font_latin: pricedown.ttf; font_phone: arialunib.ttf; font_greek: biondi.ttf; font_cyril: pricedown.ttf; font_arabi: arialunib.ttf; font_korea: arialunib.ttf; font_china: arialunib.ttf; font_other: arialunib.ttf; font_emoji: seguiemj.ttf; reload
+macros font_ascii: pricedown.ttf; font_latin: pricedown.ttf; font_phone: arialunib.ttf; font_greek: ariblk.ttf; font_cyril: pricedown.ttf; font_arabi: jannaltb.ttf; font_korea: binggraeb.ttf; font_china: nishiki.ttf; font_other: arialunib.ttf; font_emoji: seguiemj.ttf; reload
 ```
 
 ### Setting up sound effects
