@@ -7,7 +7,7 @@ macros back_color; fore_color; input_color; back_text_color; fore_text_color; in
 ```
 Fonts
 ```
-macros font_ascii; font_latin; font_phone; font_greek; font_cyril; font_arabi; font_korea; font_china; font_other; font_emoji; reload
+macros font_ascii; font_latin; font_phone; font_greek; font_cyril; font_arabi; font_korea; font_china; font_other; font_emoji
 ```
 Sound effects
 ```
