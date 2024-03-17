@@ -24,6 +24,8 @@ Lock the background image on the specific position to disable changing your back
 
 There is also a timer and alarm in the app which helps users to do some things in time, like cooking for certain amount of time. You can customize sound effects for your app user, customize fonts, GUI elements sizes and colors, everything. This unique feature of Eurohouse web app certainly makes for the web browser alternative of Linux.
 
+![Collage](https://github.com/eurohouse/baron/blob/main/baron.000.18.png?raw=true)
+
 ### Your Privacy Safe Haven
 
 In many popular IT platforms like Google or Amazon, every user authorized to use their services is just a user, nothing more. Big Tech IT giants are notorious for selling users personal data to third parties for marketing purposes. But that is not the case with Eurohouse, an advanced web desktop environment and feature-rich web-based IT platform and ecosystem. In Eurohouse, you own your account, your personalized web app settings and everything you see there, not the company nor the admin of web server in which the app is running. Every account you want to access is protected by the password that should be only known by its owner and no one else.
