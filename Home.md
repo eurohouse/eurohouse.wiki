@@ -24,7 +24,7 @@ Lock the background image on the specific position to disable changing your back
 
 There is also a timer and alarm in the app which helps users to do some things in time, like cooking for certain amount of time. You can customize sound effects for your app user, customize fonts, GUI elements sizes and colors, everything. This unique feature of Eurohouse web app certainly makes for the web browser alternative of Linux.
 
-![Collage](https://github.com/eurohouse/baron/blob/main/baron.000.18.png?raw=true)
+![Collage](https://github.com/eurohouse/baron/blob/main/baron.000.17.png?raw=true)
 
 ### Your Privacy Safe Haven
 
