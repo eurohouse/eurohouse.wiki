@@ -12,5 +12,5 @@ macros font_ascii: sfprom.ttf; font_latin: sfprom.ttf; font_phone: arialuni.ttf;
 
 ### Setting up sound effects
 ```
-macros alarm_sound: iphone_tune.wav; ticking_sound: sfx_timer.wav; background_sound: sfx_vinyl.wav; focus_sound: macos_mouse.wav; type_sound: macos_keyboard.wav; error_sound: macos_ding.wav; notify_sound: macos_notify.wav; bind_sound: macos_infobar.wav; hit_sound: macos_infobar.wav; suffer_sound: macos_popup.wav
+macros alarm_sound: iphone_tune.wav; ticking_sound: timer.wav; background_sound: vinyl.wav; focus_sound: macos_mouse.wav; type_sound: macos_keyboard.wav; error_sound: macos_ding.wav; notify_sound: macos_notify.wav; bind_sound: macos_infobar.wav; hit_sound: macos_infobar.wav; suffer_sound: macos_popup.wav
 ```
