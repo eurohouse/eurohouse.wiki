@@ -11,7 +11,7 @@ macros alarm_sound: iphone_tune.wav; ticking_sound: timer.wav; background_sound:
 ### With reloading a page
 #### Setting up a theme
 ```
-macros theme: iso; faceoff: 0; icons: 0; reload
+macros theme: iso; faceoff: 0; bardot: 0; icons: 0; reload
 ```
 #### Configuring fonts
 ```
