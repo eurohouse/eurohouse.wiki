@@ -11,7 +11,7 @@ macros alarm_sound: rtcw_completed.wav; ticking_sound: sh3_clock.wav; background
 ### With reloading a page
 #### Setting up a theme
 ```
-macros theme: gnome; icons: 1; faceoff: 1; reload
+macros theme: gnome; faceoff: 1; icons: 0; reload
 ```
 #### Configuring fonts
 ```
