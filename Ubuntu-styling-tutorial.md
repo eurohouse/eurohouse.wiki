@@ -11,7 +11,7 @@ macros alarm_sound: gnu_alarm.oga; ticking_sound: gnu_instant.oga; background_so
 ### With reloading a page
 #### Setting up theme
 ```
-macros theme: gnome; faceoff: 1; icons: 0; reload
+macros theme: gnome; faceoff: 1; bardot: 0; icons: 0; reload
 ```
 #### Configuring fonts
 ```
