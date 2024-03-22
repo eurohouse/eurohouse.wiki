@@ -11,7 +11,7 @@ macros alarm_sound: gtavc_countdown.wav; ticking_sound: gtavc_timer.wav; backgro
 ### With reloading a page
 #### Setting up theme
 ```
-macros theme: gnome; faceoff: 1; icons: 0; reload
+macros theme: gnome; faceoff: 1; bardot: 0; icons: 0; reload
 ```
 #### Configuring fonts
 ```
