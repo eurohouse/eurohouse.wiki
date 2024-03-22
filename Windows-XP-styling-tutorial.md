@@ -11,7 +11,7 @@ macros alarm_sound: winxp_ringin.wav; ticking_sound: winxp_exclamation.wav; back
 ### With reloading a page
 #### Setting up theme
 ```
-macros theme: xp; faceoff: 1; icons: 1; reload
+macros theme: xp; faceoff: 1; bardot: 0; icons: 1; reload
 ```
 #### Configuring fonts
 ```
