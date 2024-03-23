@@ -1,7 +1,7 @@
 ## Apple macOS styling tutorial
 ### Styling and interface
 ```
-> back_color: C7C7C7; fore_color: 6AA3F4; input_color: F4F4F4; back_text_color: FFFFFF; fore_text_color: FFFFFF; input_text_color: 000000; arc_fore_color: 006CF2; arc_input_color: F4F4F4; radius: 5; box_shadow: 0; gradient_deg: 180; mute: 1; gloss: 1; opacity: 64
+> back_color: C7C7C7; fore_color: 6AA3F4; input_color: F4F4F4; back_text_color: FFFFFF; fore_text_color: FFFFFF; input_text_color: 000000; arc_fore_color: 006CF2; arc_input_color: F4F4F4; radius: 5; box_shadow: 0; gradient_deg: 180; mute: 1; gloss: 1; vintage: 0; opacity: 64
 ```
 ### Setting up sound effects
 ```
