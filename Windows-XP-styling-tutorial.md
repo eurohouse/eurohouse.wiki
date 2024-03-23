@@ -2,7 +2,7 @@
 ### Without reloading a page
 #### Styling and interface
 ```
-> back_color: EBE9D8; fore_color: FC8975; input_color: F6F6F6; back_text_color: 000000; fore_text_color: FFFFFF; input_text_color: 000000; arc_fore_color: C02F08; arc_input_color: F6F6F6; radius: 3; box_shadow: 1; gradient_deg: 135; mute: 0; gloss: 1; opacity: 64
+> back_color: 75A2E3; fore_color: 8CBD98; input_color: FFFFFF; back_text_color: FFFFFF; fore_text_color: FFFFFF; input_text_color: 000000; arc_fore_color: 26792C; arc_input_color: BDBCD6; radius: 3; box_shadow: 1; gradient_deg: 135; mute: 0; gloss: 1; opacity: 64
 ```
 #### Setting up sound effects
 ```
