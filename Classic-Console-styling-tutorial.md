@@ -11,9 +11,9 @@ macros alarm_sound: rtcw_completed.wav; ticking_sound: sh3_clock.wav; background
 ### With reloading a page
 #### Setting up a theme
 ```
-macros theme: gnome; faceoff: 1; bardot: 0; icons: 1; reload
+macros theme: gnome; faceoff: 1; bardot: 0; icons: 1; /
 ```
 #### Configuring fonts
 ```
-macros font_ascii: ledcalc.ttf; font_latin: ledcalc.ttf; font_phone: clacon.ttf; font_greek: ledcalc.ttf; font_cyril: ledcalc.ttf; font_arabi: unifont.ttf; font_korea: unifont.ttf; font_china: unifont.ttf; font_other: unifont.ttf; font_emoji: seguiemj.ttf; reload
+macros font_ascii: ledcalc.ttf; font_latin: ledcalc.ttf; font_phone: clacon.ttf; font_greek: ledcalc.ttf; font_cyril: ledcalc.ttf; font_arabi: unifont.ttf; font_korea: unifont.ttf; font_china: unifont.ttf; font_other: unifont.ttf; font_emoji: seguiemj.ttf; /
 ```
