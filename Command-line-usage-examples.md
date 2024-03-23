@@ -71,7 +71,8 @@ Unbind other users
 > &&
 ```
 Kiss your account goodbye
-> :warning: BE CAREFUL! This command will DESTROY all your personal data with other stats attached to your account so PROCEED with caution.
+> :warning:
+> BE CAREFUL! This command will DESTROY all your personal data with other stats attached to your account so PROCEED with caution.
 ```
 > ~~
 ```
