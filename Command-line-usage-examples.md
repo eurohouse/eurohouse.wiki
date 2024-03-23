@@ -1,5 +1,4 @@
 ## Command line usage examples
-
 ### Check currently set parameters
 Appearance
 ```
@@ -13,21 +12,16 @@ Fonts
 ```
 > font_ascii; font_latin; font_phone; font_greek; font_cyril; font_arabi; font_korea; font_china; font_other; font_emoji
 ```
-
 ### Date and time formats
-ISO 8601
 ```
-exec date_format: Y-m-d; time_format: H:i:s
+> date_format: Y-m-d; time_format: H:i:s; ## ISO 8601
 ```
-European
 ```
-exec date_format: d.m.Y; time_format: H:i:s
+> date_format: d.m.Y; time_format: H:i:s; ## European
 ```
-American
 ```
-exec date_format: D M j; time_format: H:i:s
+> date_format: D M j; time_format: H:i:s; ## American
 ```
-
 ### Git-based package manager
 > [!NOTE]
 > Please run these commands in a sequential order
