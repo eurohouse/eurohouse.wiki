@@ -11,9 +11,9 @@ macros alarm_sound: winxp_ringin.wav; ticking_sound: winxp_exclamation.wav; back
 ### With reloading a page
 #### Setting up theme
 ```
-macros theme: xp; faceoff: 1; bardot: 0; icons: 1; reload
+macros theme: xp; faceoff: 1; bardot: 0; icons: 1; /
 ```
 #### Configuring fonts
 ```
-macros font_ascii: framd.ttf; font_latin: framd.ttf; font_phone: arialuni.ttf; font_greek: framd.ttf; font_cyril: framd.ttf; font_arabi: arialuni.ttf; font_korea: arialuni.ttf; font_china: arialuni.ttf; font_other: arialuni.ttf; font_emoji: seguiemj.ttf; reload
+macros font_ascii: framd.ttf; font_latin: framd.ttf; font_phone: arialuni.ttf; font_greek: framd.ttf; font_cyril: framd.ttf; font_arabi: arialuni.ttf; font_korea: arialuni.ttf; font_china: arialuni.ttf; font_other: arialuni.ttf; font_emoji: seguiemj.ttf; /
 ```
