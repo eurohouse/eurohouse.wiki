@@ -52,25 +52,27 @@ get -d snake bomberman
 ### Executing macros
 Adding vintage flair and navigate back
 ```
-exec vintage: 1; sepia: 50; grayscale: 50; ..
+> vintage: 1; sepia: 50; grayscale: 50; ..
 ```
-Clear messages and access chat (only works in root account)
+Compose two messages and go to chat (only works in root account)
 ```
-exec >>; _news_feed
+> >>Hello; >World; _news_feed
 ```
-Clear your password and log out
+Clear messages and go to chat (only works in root account)
 ```
-exec ~; logout
+> >>; _news_feed
 ```
 Display contents of multiple packages
 ```
-exec *botticelli,orchestra,vaudeville
+> *media,avatar,bootfont
 ```
 Unbind other users
 ```
-exec &&
+> &&
 ```
 Kiss your account goodbye
+> [!WARNING]  
+> BE CAREFUL! This command will DESTROY all your personal data with other stats attached to your account so PROCEED with caution.
 ```
-exec ~~
+> ~~
 ```
