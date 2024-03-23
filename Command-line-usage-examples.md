@@ -41,29 +41,23 @@ get rollercoaster virtualcity -m infofintech/snake infofintech/bomberman>main
 get -d snake bomberman
 ```
 ### Executing macros
-Adding vintage flair and navigate back
 ```
-> vintage: 1; sepia: 50; grayscale: 50; ..
+> vintage: 1; sepia: 50; grayscale: 50; ..; ## Adding vintage flair and navigate back
 ```
-Compose two messages and go to chat (only works in root account)
 ```
-> >>Hello; >World; _news_feed
+> >>Hello; >World; _news_feed; ## Compose two messages and go to chat (only works in root account)
 ```
-Clear messages and go to chat (only works in root account)
 ```
-> >>; _news_feed
+> >>; _news_feed; ## Clear messages and go to chat (only works in root account)
 ```
-Display contents of multiple packages
 ```
-> *media,avatar,bootfont
+> *media,avatar,bootfont; ## Display contents of multiple packages
 ```
-Unbind other users
 ```
-> &&
+> ## Unbind other users; &&
 ```
-Kiss your account goodbye
 > [!WARNING]
 > Be careful! This command will destroy all your personal data with other stats attached to your account so proceed with caution.
 ```
-> ~~
+> ## Kiss your account goodbye; ~~
 ```
