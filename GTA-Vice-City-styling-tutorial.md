@@ -11,9 +11,9 @@ macros alarm_sound: gtavc_countdown.wav; ticking_sound: gtavc_timer.wav; backgro
 ### With reloading a page
 #### Setting up theme
 ```
-macros theme: gnome; faceoff: 1; bardot: 0; icons: 0; reload
+macros theme: gnome; faceoff: 1; bardot: 0; icons: 0; /
 ```
 #### Configuring fonts
 ```
-macros font_ascii: pricedown.ttf; font_latin: pricedown.ttf; font_phone: arialunib.ttf; font_greek: ariblk.ttf; font_cyril: pricedown.ttf; font_arabi: jannaltb.ttf; font_korea: binggraeb.ttf; font_china: nishiki.ttf; font_other: arialunib.ttf; font_emoji: seguiemj.ttf; reload
+macros font_ascii: pricedown.ttf; font_latin: pricedown.ttf; font_phone: arialunib.ttf; font_greek: ariblk.ttf; font_cyril: pricedown.ttf; font_arabi: jannaltb.ttf; font_korea: binggraeb.ttf; font_china: nishiki.ttf; font_other: arialunib.ttf; font_emoji: seguiemj.ttf; /
 ```
