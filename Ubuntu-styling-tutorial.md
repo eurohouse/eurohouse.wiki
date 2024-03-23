@@ -11,9 +11,9 @@ macros alarm_sound: gnu_alarm.oga; ticking_sound: gnu_instant.oga; background_so
 ### With reloading a page
 #### Setting up theme
 ```
-macros theme: gnome; faceoff: 1; bardot: 0; icons: 1; reload
+macros theme: gnome; faceoff: 1; bardot: 0; icons: 1; /
 ```
 #### Configuring fonts
 ```
-macros font_ascii: ubuntu.ttf; font_latin: ubuntu.ttf; font_phone: arialuni.ttf; font_greek: ubuntu.ttf; font_cyril: ubuntu.ttf; font_arabi: arialuni.ttf; font_korea: arialuni.ttf; font_china: arialuni.ttf; font_other: arialuni.ttf; font_emoji: notocolr.ttf; reload
+macros font_ascii: ubuntu.ttf; font_latin: ubuntu.ttf; font_phone: arialuni.ttf; font_greek: ubuntu.ttf; font_cyril: ubuntu.ttf; font_arabi: arialuni.ttf; font_korea: arialuni.ttf; font_china: arialuni.ttf; font_other: arialuni.ttf; font_emoji: notocolr.ttf; /
 ```
