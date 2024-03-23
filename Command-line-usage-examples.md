@@ -29,7 +29,7 @@ exec date_format: D M j; time_format: H:i:s
 ```
 
 ### Git-based package manager
-> [!NOTE]  
+> [!NOTE]
 > Please run these commands in a sequential order
 ```
 get -i https://github.com/infofintech/dice>main
@@ -71,8 +71,8 @@ Unbind other users
 > &&
 ```
 Kiss your account goodbye
-> :warning:
-> BE CAREFUL! This command will DESTROY all your personal data with other stats attached to your account so PROCEED with caution.
+> [!WARNING]
+> Be careful! This command will destroy all your personal data with other stats attached to your account so proceed with caution.
 ```
 > ~~
 ```
