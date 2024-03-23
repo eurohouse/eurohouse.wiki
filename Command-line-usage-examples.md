@@ -41,17 +41,19 @@ get rollercoaster virtualcity -m infofintech/snake infofintech/bomberman>main
 get -d snake bomberman
 ```
 ### Executing macros
+> [!NOTE]
+> These are some examples of macros commands where commenting should not be put at the end of the sequence.
 ```
-> vintage: 1; sepia: 50; grayscale: 50; ..; ## Adding vintage flair and navigate back
-```
-```
-> >>Hello; >World; _news_feed; ## Compose two messages and go to chat (only works in root account)
-```
-```
-> >>; _news_feed; ## Clear messages and go to chat (only works in root account)
+> ## Adding vintage flair and navigate back; vintage: 1; sepia: 50; grayscale: 50; ..
 ```
 ```
-> *media,avatar,bootfont; ## Display contents of multiple packages
+> ## Compose two messages and go to chat (only works in root account); >>Hello; >World; _news_feed
+```
+```
+> ## Clear messages and go to chat (only works in root account); >>; _news_feed
+```
+```
+> ## Display contents of multiple packages; *media,avatar,bootfont
 ```
 ```
 > ## Unbind other users; &&
