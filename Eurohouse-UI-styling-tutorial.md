@@ -11,9 +11,9 @@ macros alarm_sound: iphone_tune.wav; ticking_sound: timer.wav; background_sound:
 ### With reloading a page
 #### Setting up a theme
 ```
-macros theme: iso; faceoff: 0; bardot: 0; icons: 0; reload
+macros theme: iso; faceoff: 0; bardot: 0; icons: 0; /
 ```
 #### Configuring fonts
 ```
-macros font_ascii: flexo.ttf; font_latin: flexo.ttf; font_phone: l_10646.ttf; font_greek: adgro.otf; font_cyril: ubuntu.ttf; font_arabi: jannalt.ttf; font_korea: binggrae.ttf; font_china: arialuni.ttf; font_other: arialuni.ttf; font_emoji: twemoji.ttf; reload
+macros font_ascii: flexo.ttf; font_latin: flexo.ttf; font_phone: l_10646.ttf; font_greek: adgro.otf; font_cyril: ubuntu.ttf; font_arabi: jannalt.ttf; font_korea: binggrae.ttf; font_china: arialuni.ttf; font_other: arialuni.ttf; font_emoji: twemoji.ttf; /
 ```
