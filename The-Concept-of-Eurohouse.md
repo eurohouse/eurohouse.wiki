@@ -16,5 +16,5 @@ Then there are more improved ways to store the wallpaper collection data, with d
 
 The latest version of Eurohouse web app includes such features as improved graphical user interface and command line, easier and more intuitive commands and an improved method of openin g and formatting JSON arrays. There's no need to manually enter user profile settings entries to a profile's JSON file: the app will do this routine job for you, adding entries from the app settings user defaults entry and remove those that are missing in the global app settings.
 
-### Philosophy of Eurohouse
+### The Philosophy of Eurohouse
 
