@@ -1,20 +1,20 @@
 ## Command line usage examples
 ### Check currently set parameters
 ```
-` back_color; fore_color; input_color; back_text_color; fore_text_color; input_text_color; arc_fore_color; arc_input_color; radius; box_shadow; gradient_deg; mute; gloss; vintage; sepia; grayscale; background; opacity; ## UX/UI; alarm_sound; ticking_sound; background_sound; focus_sound; type_sound; error_sound; notify_sound; bind_sound; hit_sound; suffer_sound; ## Sound Scheme
+back_color; fore_color; input_color; back_text_color; fore_text_color; input_text_color; arc_fore_color; arc_input_color; radius; box_shadow; gradient_deg; mute; gloss; vintage; sepia; grayscale; background; opacity; ## UX/UI; alarm_sound; ticking_sound; background_sound; focus_sound; type_sound; error_sound; notify_sound; bind_sound; hit_sound; suffer_sound; ## Sound Scheme;
 ```
 ```
-` font_ascii; font_latin; font_phone; font_greek; font_cyril; font_arabi; font_korea; font_china; font_other; font_emoji; ## Fonts
+font_ascii; font_latin; font_phone; font_greek; font_cyril; font_arabi; font_korea; font_china; font_other; font_emoji; ## Fonts;
 ```
 ### Date and time formats
 ```
-` date_format: Y-m-d; time_format: H:i:s; ## ISO 8601
+date_format: Y-m-d; time_format: H:i:s; ## ISO 8601;
 ```
 ```
-` date_format: d.m.Y; time_format: H:i:s; ## European
+date_format: d.m.Y; time_format: H:i:s; ## European;
 ```
 ```
-` date_format: D M j; time_format: H:i:s; ## American
+date_format: D M j; time_format: H:i:s; ## American;
 ```
 ### Git-based package manager
 > [!NOTE]
@@ -41,22 +41,22 @@ get -d snake bomberman
 > [!NOTE]
 > These are some examples of macros commands where commenting should not be put at the end of the sequence.
 ```
-` ## Adding vintage flair and navigate back; vintage: 1; sepia: 50; grayscale: 50; ..
+## Adding vintage flair and navigate back; vintage: 1; sepia: 50; grayscale: 50; ...
 ```
 ```
-` ## Compose two messages and go to chat (only works in root account); >>Hello; >World; _news_feed
+## Compose two messages and go to chat (only works in root account); >> Hello; > World; _news_feed;
 ```
 ```
-` ## Clear messages and go to chat (only works in root account); >>; _news_feed
+## Clear messages and go to chat (only works in root account); >> ; _news_feed;
 ```
 ```
-` ## Display contents of multiple packages; *media,avatar,bootfont
+## Display contents of multiple packages; *media,avatar,bootfont;
 ```
 ```
-` ## Unbind other users; &&
+## Unbind other users; &&;
 ```
 > [!WARNING]
 > Be careful! This command will destroy all your personal data with other stats attached to your account so proceed with caution.
 ```
-` ## Kiss your account goodbye; ~~
+## Kiss your account goodbye; ~~;
 ```
