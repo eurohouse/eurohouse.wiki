@@ -14,7 +14,7 @@ date_format: Y-m-d; time_format: H:i:s; ## ISO 8601;
 date_format: d.m.Y; time_format: H:i:s; ## European;
 ```
 ```
-date_format: D M j; time_format: H:i:s; ## American;
+date_format: D M j; time_format: h:i A; ## American;
 ```
 ### Git-based package manager
 > [!NOTE]
