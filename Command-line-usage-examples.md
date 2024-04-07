@@ -1,13 +1,13 @@
 ## Command line usage examples
 ### Check currently set parameters
 ```
-back_color; fore_color; input_color; back_text_color; fore_text_color; input_text_color; arc_fore_color; arc_input_color; radius; box_shadow; gradient_deg; mute; gloss; vintage; sepia; grayscale; background; opacity; ## UX/UI;
+## UX/UI; back_color; fore_color; input_color; back_text_color; fore_text_color; input_text_color; arc_fore_color; arc_input_color; radius; box_shadow; gradient_deg; mute; gloss; vintage; sepia; grayscale; background; opacity;
 ```
 ```
-alarm_sound; ticking_sound; background_sound; focus_sound; type_sound; error_sound; notify_sound; bind_sound; hit_sound; suffer_sound; ## Sounds;
+## Sounds; alarm_sound; ticking_sound; background_sound; focus_sound; type_sound; error_sound; notify_sound; bind_sound; hit_sound; suffer_sound;
 ```
 ```
-font_ascii; font_latin; font_phone; font_greek; font_cyril; font_arabi; font_korea; font_china; font_other; font_emoji; ## Fonts;
+## Fonts; font_ascii; font_latin; font_phone; font_greek; font_cyril; font_arabi; font_korea; font_china; font_other; font_emoji;
 ```
 ### Date and time formats
 ```
