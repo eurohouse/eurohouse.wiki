@@ -1,6 +1,6 @@
 ## The Concept of Eurohouse
 
-![Collage](https://github.com/eurohouse/mascarpone/blob/main/mascarpone.003.01a.png?raw=true)
+![Collage](https://github.com/eurohouse/mascarpone/blob/main/mascarpone.003.01.png?raw=true)
 
 ### The History of Brand
 
