@@ -22,9 +22,9 @@ Eurohouse has some built-in features like date & time display, alarm and math ex
 
 Lock the background image on the specific position to disable changing your background image with your current time with Lock button. You can also stroll through all the images in one collection series with Benchmark button, so the app would display the slideshow of all the images in series per one day in 2 minutes. Click the Power button to show/hide the head-up display panels in the web app. The Live Wallpaper Engine which displays background image based on user settings was designed for the Eurohouse web app, the idea was inspired by the Apple macOS dynamic wallpaper option which loads background picture depending on current time on a device.
 
-There is also a timer and alarm in the app which helps users to do some things in time, like cooking or waiting for a cab for certain amount of time. You can customize sound effects for your app user, customize fonts, GUI elements sizes and colors, everything. This unique feature of Eurohouse web app certainly makes for the web browser alternative of Linux. There are more and more interesting ways to entertain the web app users out there, don't miss them out!
-
 ![Collage](https://github.com/eurohouse/baron/blob/main/baron.000.17.png?raw=true)
+
+There is also a timer and alarm in the app which helps users to do some things in time, like cooking or waiting for a cab for certain amount of time. You can customize sound effects for your app user, customize fonts, GUI elements sizes and colors, everything. This unique feature of Eurohouse web app certainly makes for the web browser alternative of Linux. There are more and more interesting ways to entertain the web app users out there, don't miss them out!
 
 ### Your Privacy Safe Haven
 
