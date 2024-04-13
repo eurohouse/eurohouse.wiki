@@ -1,4 +1,4 @@
-## Luxury Web App
+## Some Luxury Features You Won't Find Anywhere Else
 
 ![Collage](https://github.com/eurohouse/baron/blob/main/baron.000.17.png?raw=true)
 
