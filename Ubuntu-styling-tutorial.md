@@ -1,10 +1,10 @@
 ## Ubuntu styling tutorial
 ```
-## UX/UI; back_color: C6C6C6; fore_color: 0E8420; input_color: E7E7E7; back_text_color: FFFFFF; fore_text_color: FFFFFF; input_text_color: 000000; arc_fore_color: 0E8420; arc_input_color: E7E7E7; radius: 5; box_shadow: 0; gradient_deg: 180; gloss: 0; opacity: 64;
+# UX/UI; back_color: C6C6C6; fore_color: 0E8420; input_color: E7E7E7; back_text_color: FFFFFF; fore_text_color: FFFFFF; input_text_color: 000000; arc_fore_color: 0E8420; arc_input_color: E7E7E7; radius: 5; box_shadow: 0; gradient_deg: 180; gloss: 0; opacity: 64;
 ```
 ```
-## Sounds; mute: 0; alarm_sound: gnu_alarm.oga; ticking_sound: gnu_instant.oga; background_sound: ubuntu_startup.oga; focus_sound: gnu_info.oga; type_sound: gnu_info.oga; error_sound: gnu_bell.oga; notify_sound: gnu_instant.oga; bind_sound: gnu_message.oga; hit_sound: gnu_message.oga; suffer_sound: gnu_message.oga;
+# Sounds; mute: 0; alarm_sound: gnu_alarm.oga; ticking_sound: gnu_instant.oga; background_sound: ubuntu_startup.oga; focus_sound: gnu_info.oga; type_sound: gnu_info.oga; error_sound: gnu_bell.oga; notify_sound: gnu_instant.oga; bind_sound: gnu_message.oga; hit_sound: gnu_message.oga; suffer_sound: gnu_message.oga;
 ```
 ```
-## Fonts; font_ascii: Ubuntu-R.ttf; font_latin: Ubuntu-R.ttf; font_phone: l_10646.ttf; font_greek: Ubuntu-R.ttf; font_cyril: Ubuntu-R.ttf; font_arabi: arialuni.ttf; font_korea: arialuni.ttf; font_china: arialuni.ttf; font_other: arialuni.ttf; font_emoji: NotoColorEmoji.ttf; ==;
+# Fonts; font_ascii: Ubuntu-R.ttf; font_latin: Ubuntu-R.ttf; font_phone: l_10646.ttf; font_greek: Ubuntu-R.ttf; font_cyril: Ubuntu-R.ttf; font_arabi: arialuni.ttf; font_korea: arialuni.ttf; font_china: arialuni.ttf; font_other: arialuni.ttf; font_emoji: NotoColorEmoji.ttf; =;
 ```
