@@ -6,5 +6,6 @@
 # macOS Theme; mute: 1; alarm_sound: iphone_tune.wav; ticking_sound: timer.wav; background_sound: vinyl.wav; focus_sound: macos_mouse.wav; type_sound: macos_keyboard.wav; error_sound: macos_ding.wav; notify_sound: macos_notify.wav; bind_sound: macos_infobar.wav; hit_sound: macos_infobar.wav; suffer_sound: macos_popup.wav;
 ```
 ```
-# Flexo Fonts; font_ascii: Flexo-Medium.ttf; font_latin: Flexo-Medium.ttf; font_phone: l_10646.ttf; font_greek: AdriaGrotesk.otf; font_cyril: lugra.ttf; font_arabi: arialuni.ttf; font_korea: arialuni.ttf; font_china: arialuni.ttf; font_other: arialuni.ttf; font_emoji: Twemoji.ttf; =;
+# Flexo Medium; font_ascii: Flexo-Medium.ttf; font_latin: Flexo-Medium.ttf; font_phone: l_10646.ttf; font_greek: AdriaGrotesk.otf; font_cyril: lugra.ttf; font_arabi: arialuni.ttf; font_korea: arialuni.ttf; font_china: arialuni.ttf; font_other: arialuni.ttf; font_emoji: Twemoji.ttf; =;
 ```
+# Flexo Bold; font_ascii: Flexo-Bold.ttf; font_latin: Flexo-Bold.ttf; font_phone: l_10646.ttf; font_greek: AdriaGrotesk-Medium.otf; font_cyril: lugrab.ttf; font_arabi: arialunib.ttf; font_korea: arialunib.ttf; font_china: arialunib.ttf; font_other: arialunib.ttf; font_emoji: Twemoji.ttf; =;
