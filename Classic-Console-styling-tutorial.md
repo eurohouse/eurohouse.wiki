@@ -6,5 +6,5 @@
 # RTCW SFX; mute: 0; alarm_sound: rtcw_completed.wav; ticking_sound: sh3_clock.wav; background_sound: rtcw_action.wav; focus_sound: rtcw_wood1.wav; type_sound: rtcw_flesh1.wav; error_sound: rtcw_clank1.wav; notify_sound: rtcw_doorclose.wav; bind_sound: rtcw_slash0.wav; hit_sound: rtcw_slash1.wav; suffer_sound: rtcw_hit2.wav;
 ```
 ```
-# Console Fonts; font_ascii: LEDCalculator.ttf; font_latin: LEDCalculator.ttf; font_phone: clacon.ttf; font_greek: LEDCalculator.ttf; font_cyril: LEDCalculator.ttf; font_arabi: UnifontMedium.ttf; font_korea: UnifontMedium.ttf; font_china: UnifontMedium.ttf; font_other: UnifontMedium.ttf; font_emoji: seguiemj.ttf; =;
+# Console Fonts; font_ascii: LEDCalculator.ttf; font_latin: LEDCalculator.ttf; font_phone: UnifontMedium.ttf; font_greek: LEDCalculator.ttf; font_cyril: LEDCalculator.ttf; font_arabi: UnifontMedium.ttf; font_korea: UnifontMedium.ttf; font_china: UnifontMedium.ttf; font_other: UnifontMedium.ttf; font_emoji: seguiemj.ttf; =;
 ```
