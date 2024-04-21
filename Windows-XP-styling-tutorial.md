@@ -4,5 +4,5 @@ back_color: 75A2E3; fore_color: 8CBD98; input_color: FFFFFF; back_text_color: FF
 ```
 ![Screenshot](https://github.com/eurohouse/eurohouse/blob/main/euro-xp.png?raw=true)
 ```
-font_ascii: framd.ttf; font_latin: framd.ttf; font_phone: l_10646.ttf; font_greek: framd.ttf; font_cyril: framd.ttf; font_arabi: arialuni.ttf; font_korea: arialuni.ttf; font_china: arialuni.ttf; font_other: arialuni.ttf; font_emoji: NotoColorEmoji.ttf; theme: redmond; menu: file_finder,news_feed,text_editor,preferences,personalization,user_accounts,visual_effects,media_player,volume_control; units: US; icons: 1; =;
+font_ascii: framd.ttf; font_latin: framd.ttf; font_phone: l_10646.ttf; font_greek: framd.ttf; font_cyril: framd.ttf; font_arabi: arialuni.ttf; font_korea: arialuni.ttf; font_china: arialuni.ttf; font_other: arialuni.ttf; font_emoji: NotoColorEmoji.ttf; theme: redmond; menu: file_finder,news_feed,text_editor,preferences,personalization,user_accounts,visual_effects,media_player,volume_control; icons: 1; =;
 ```
