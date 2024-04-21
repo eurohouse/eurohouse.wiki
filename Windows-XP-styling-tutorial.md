@@ -33,3 +33,7 @@
 ```
 # Trebuchet Fonts; font_ascii: trebucbd.ttf; font_latin: trebucbd.ttf; font_phone: l_10646.ttf; font_greek: trebucbd.ttf; font_cyril: trebucbd.ttf; font_arabi: arialuni.ttf; font_korea: arialuni.ttf; font_china: arialuni.ttf; font_other: arialuni.ttf; font_emoji: seguiemj.ttf; =;
 ```
+### Menu Items
+```
+# XP Desktop; theme: redmond; units: US; menu: file_finder,sound_mixer,preferences,news_feed,personalization,user_accounts,visual_effects,text_editor,volume_control,media_player; =;
+```
