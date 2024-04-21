@@ -1,4 +1,5 @@
 ## Classic Console styling tutorial
+![Screenshot](https://github.com/eurohouse/eurohouse/blob/main/eurohouse-classic.png?raw=true)
 ```
 # Retro; back_color: EDE9DA; fore_color: CDCABA; input_color: FCF8E9; back_text_color: 000000; fore_text_color: 000000; input_text_color: 000000; blank_color: 000000; blank_text_color: 000000; arc_fore_color: CDCABA; arc_input_color: FCF8E9; radius: 0; box_shadow: 1.5; gradient_deg: 180; gloss: 0; background: none; opacity: 255; avatar: windows; title: BIOS GRUB; description: ; date_format: Y-m-d; time_format: H:i:s; reticle: musket; private: 1; autoplay: 0; mute: 0; alarm_sound: rtcw_completed.wav; ticking_sound: sh3_clock.wav; background_sound: rtcw_action.wav; focus_sound: rtcw_wood1.wav; type_sound: rtcw_flesh1.wav; error_sound: rtcw_clank1.wav; notify_sound: rtcw_doorclose.wav; bind_sound: rtcw_slash0.wav; hit_sound: rtcw_slash1.wav; suffer_sound: rtcw_hit2.wav;
 ```
