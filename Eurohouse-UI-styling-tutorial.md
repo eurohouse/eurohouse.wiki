@@ -12,5 +12,5 @@
 ```
 ### Factory Settings
 ```
-# Restore Defaults; theme: iso; menu: file_finder,preferences; =;
+# Restore Defaults; theme: iso; menu: file_finder,preferences; units: EU; icons: 0; =;
 ```
