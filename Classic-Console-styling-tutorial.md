@@ -4,5 +4,5 @@ back_color: EDE9DA; fore_color: CDCABA; input_color: FCF8E9; back_text_color: 00
 ```
 ![Screenshot](https://github.com/eurohouse/eurohouse/blob/main/euro-retro.png?raw=true)
 ```
-font_ascii: LEDCalculator.ttf; font_latin: LEDCalculator.ttf; font_phone: UnifontMedium.ttf; font_greek: LEDCalculator.ttf; font_cyril: LEDCalculator.ttf; font_arabi: UnifontMedium.ttf; font_korea: UnifontMedium.ttf; font_china: UnifontMedium.ttf; font_other: UnifontMedium.ttf; font_emoji: seguiemj.ttf; theme: gnome; theme: iec; menu: file_finder,preferences,personalization,user_accounts,news_feed; units: EU; icons: 0; =;
+font_ascii: LEDCalculator.ttf; font_latin: LEDCalculator.ttf; font_phone: UnifontMedium.ttf; font_greek: LEDCalculator.ttf; font_cyril: LEDCalculator.ttf; font_arabi: UnifontMedium.ttf; font_korea: UnifontMedium.ttf; font_china: UnifontMedium.ttf; font_other: UnifontMedium.ttf; font_emoji: seguiemj.ttf; theme: gnome; theme: iec; menu: file_explorer,preferences,personalization,local_user_manager; icons: 0; =;
 ```
