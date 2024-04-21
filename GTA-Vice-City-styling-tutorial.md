@@ -19,5 +19,5 @@
 ```
 ### Menu Items
 ```
-# GTA VC Menu; menu: file_finder,preferences,personalization; units: US; icons: 0; =;
+# GTA VC Menu; theme: redmond; menu: file_finder,preferences,personalization; units: US; icons: 0; =;
 ```
