@@ -4,5 +4,5 @@ back_color: 00ACC3; fore_color: 198246F0; input_color: 1974A580; back_text_color
 ```
 ![Screenshot](https://github.com/eurohouse/eurohouse/blob/main/euro-vc.png?raw=true)
 ```
-font_ascii: RageItalicLetPlain.otf; font_latin: SignPainter-Housescript.otf; font_phone: l_10646.ttf; font_greek: SignPainter-Housescript.otf; font_cyril: RageItalicLetPlain.otf; font_arabi: arialuni.ttf; font_korea: arialuni.ttf; font_china: arialuni.ttf; font_other: arialuni.ttf; font_emoji: seguiemj.ttf; theme: redmond; menu: file_finder,preferences,personalization,visual_effects,volume_control; units: US; icons: 0; =;
+font_ascii: RageItalicLetPlain.otf; font_latin: SignPainter-Housescript.otf; font_phone: l_10646.ttf; font_greek: SignPainter-Housescript.otf; font_cyril: RageItalicLetPlain.otf; font_arabi: arialuni.ttf; font_korea: arialuni.ttf; font_china: arialuni.ttf; font_other: arialuni.ttf; font_emoji: seguiemj.ttf; theme: redmond; menu: file_finder,preferences,personalization,volume_control; icons: 0; =;
 ```
