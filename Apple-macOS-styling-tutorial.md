@@ -13,5 +13,5 @@
 ```
 ### Menu Items
 ```
-# iPhone Menu; theme: cupertino; menu: user_accounts,news_feed,text_editor,file_finder,personalization,preferences,visual_effects,browse_europedia,sound_mixer; =;
+# iPhone Menu; theme: cupertino; units: EU; menu: user_accounts,news_feed,text_editor,file_finder,personalization,preferences,visual_effects,browse_europedia,volume_control; =;
 ```
