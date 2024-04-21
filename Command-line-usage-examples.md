@@ -19,45 +19,6 @@ date_format: d.m.Y; time_format: H:i:s; # European;
 ```
 date_format: D M j; time_format: h:i A; # American;
 ```
-### Setting permanent wallpaper
-> [!NOTE]
-> To run these commands with success, you should have installed the following packages
-```
-get -i eurohouse/baron eurohouse/epoque eurohouse/mascarpone infofintech/kunstkammer
-```
-```
-# Ascent; background: mascarpone.002.00.png; lock: 1; entry: ; hour: 01;
-```
-```
-# Autumn; background: epoque.002.00.png; lock: 1; entry: ; hour: 05;
-```
-```
-# Azul; background: mascarpone.002.00.png; lock: 1; entry: ; hour: 14;
-```
-```
-# Bliss; background: mascarpone.002.00.png; lock: 1; entry: ; hour: 12;
-```
-```
-# Blue hills; background: baron.000.00.png; lock: 1; entry: ; hour: 20;
-```
-```
-# Follow; background: mascarpone.003.00.png; lock: 1; entry: ; hour: 02;
-```
-```
-# Stonehenge; background: kunstkammer.001.00.png; lock: 1; entry: ; hour: 02;
-```
-```
-# Sunset; background: mascarpone.001.00.png; lock: 1; entry: ; hour: 21;
-```
-```
-# Tulips; background: mascarpone.003.00.png; lock: 1; entry: ; hour: 17;
-```
-```
-# Wind; background: mascarpone.003.00.png; lock: 1; entry: ; hour: 20;
-```
-```
-# Winter; background: mascarpone.003.00.png; lock: 1; entry: ; hour: 14;
-```
 ### Git-based package manager
 > [!NOTE]
 > Please run these commands in a sequential order
