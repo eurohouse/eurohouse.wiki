@@ -4,5 +4,5 @@ back_color: C0BFC0; fore_color: 605F60; input_color: E5E5E5; back_text_color: FF
 ```
 ![Screenshot](https://github.com/eurohouse/eurohouse/blob/main/euro-ui.png?raw=true)
 ```
-font_ascii: Flexo-Medium.ttf; font_latin: Flexo-Medium.ttf; font_phone: l_10646.ttf; font_greek: AdriaGrotesk.otf; font_cyril: lugra.ttf; font_arabi: arialuni.ttf; font_korea: arialuni.ttf; font_china: arialuni.ttf; font_other: arialuni.ttf; font_emoji: Twemoji.ttf; theme: iso; menu: file_finder,preferences; icons: 0; =;
+font_ascii: Flexo-Medium.ttf; font_latin: Flexo-Medium.ttf; font_phone: l_10646.ttf; font_greek: AdriaGrotesk.otf; font_cyril: lugra.ttf; font_arabi: arialuni.ttf; font_korea: arialuni.ttf; font_china: arialuni.ttf; font_other: arialuni.ttf; font_emoji: Twemoji.ttf; theme: iso; menu: file_finder,preferences,personalization,user_accounts; icons: 0; =;
 ```
