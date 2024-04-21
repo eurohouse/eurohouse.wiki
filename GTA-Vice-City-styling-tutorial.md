@@ -19,5 +19,5 @@
 ```
 ### Menu Items
 ```
-# Restore Defaults; theme: iso; menu: file_finder,preferences,personalization; units: US; =;
+# GTA VC Menu; menu: file_finder,preferences,personalization; units: US; icons: 0; =;
 ```
