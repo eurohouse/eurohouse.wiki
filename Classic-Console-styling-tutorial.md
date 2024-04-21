@@ -13,5 +13,5 @@
 ```
 ### Menu Items
 ```
-# Retro PC Menu; theme: gnome; menu: user_accounts,news_feed,text_editor,file_finder,personalization,preferences,visual_effects,browse_europedia,sound_mixer; =;
+# Retro PC Menu; theme: gnome; theme: gnome; menu: file_finder,preferences,personalization,user_accounts,news_feed; units: EU; icons: 0; =;
 ```
