@@ -11,7 +11,7 @@
 ```
 # San Francisco; font_ascii: SFProText-Medium.otf; font_latin: SFProText-Medium.otf; font_phone: l_10646.ttf; font_greek: SFProText-Medium.otf; font_cyril: SFProText-Medium.otf; font_arabi: arialuni.ttf; font_korea: arialuni.ttf; font_china: arialuni.ttf; font_other: arialuni.ttf; font_emoji: Apple-Emoji.ttf; =;
 ```
-### Setting up menu items
+### Menu Items
 ```
 # iPhone Menu; theme: cupertino; menu: user_accounts,news_feed,text_editor,file_finder,personalization,preferences,visual_effects,browse_europedia,sound_mixer; =;
 ```
