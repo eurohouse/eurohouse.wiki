@@ -1,4 +1,5 @@
 ## Classic Console styling tutorial
+### Setting up parameters
 ```
 # Retro Computer; back_color: EDE9DA; fore_color: CDCABA; input_color: FCF8E9; back_text_color: 000000; fore_text_color: 000000; input_text_color: 000000; blank_color: 000000; blank_text_color: 000000; arc_fore_color: CDCABA; arc_input_color: FCF8E9; radius: 0; box_shadow: 1.5; gradient_deg: 180; gloss: 0; background: none; opacity: 255;
 ```
