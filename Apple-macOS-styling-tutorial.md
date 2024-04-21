@@ -4,5 +4,5 @@ back_color: C7C7C7; fore_color: 6AA3F4; input_color: F4F4F4; back_text_color: FF
 ```
 ![Screenshot](https://github.com/eurohouse/eurohouse/blob/main/euro-mac.png?raw=true)
 ```
-font_ascii: SFProText-Medium.otf; font_latin: SFProText-Medium.otf; font_phone: l_10646.ttf; font_greek: SFProText-Medium.otf; font_cyril: SFProText-Medium.otf; font_arabi: arialuni.ttf; font_korea: arialuni.ttf; font_china: arialuni.ttf; font_other: arialuni.ttf; font_emoji: Apple-Emoji.ttf; theme: cupertino; menu: user_accounts,file_finder,preferences,personalization,visual_effects,text_editor,browse_europedia,media_player,volume_control,news_feed; units: EU; icons: 1; =;
+font_ascii: SFProText-Medium.otf; font_latin: SFProText-Medium.otf; font_phone: l_10646.ttf; font_greek: SFProText-Medium.otf; font_cyril: SFProText-Medium.otf; font_arabi: arialuni.ttf; font_korea: arialuni.ttf; font_china: arialuni.ttf; font_other: arialuni.ttf; font_emoji: Apple-Emoji.ttf; theme: cupertino; menu: user_accounts,file_finder,preferences,personalization,visual_effects,text_editor,browse_europedia,media_player,volume_control,news_feed; icons: 1; =;
 ```
