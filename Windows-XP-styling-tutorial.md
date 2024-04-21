@@ -35,5 +35,5 @@
 ```
 ### Menu Items
 ```
-# XP Desktop; theme: redmond; units: US; menu: file_finder,sound_mixer,preferences,news_feed,personalization,user_accounts,visual_effects,text_editor,volume_control,media_player; =;
+# XP Desktop; theme: redmond; menu: file_finder,sound_mixer,preferences,news_feed,personalization,user_accounts,visual_effects,text_editor,volume_control,media_player; units: US; =;
 ```
