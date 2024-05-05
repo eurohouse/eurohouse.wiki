@@ -50,6 +50,9 @@ get -d snake bomberman
 # Display contents of multiple packages; *media,avatar,bootfont;
 ```
 ```
+# Only Eurohouse wallpapers; lock_background: baron,cappuccino,epoque,mascarpone; =;
+```
+```
 # Unbind other users; &;
 ```
 > [!WARNING]
