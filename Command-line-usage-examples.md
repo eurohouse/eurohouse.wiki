@@ -20,7 +20,7 @@ date_format: M j Y; time_format: h:i A; # British;
 date_format: D M j; time_format: h:i A; # American;
 ```
 ```
-date_format: Y年n月j日; time_format: G:i:s; # Japanese;
+date_format: Y年n月j日; time_format: G時間i分s秒; # Japanese;
 ```
 ### Git-based package manager
 > [!NOTE]
