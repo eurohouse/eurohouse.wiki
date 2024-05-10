@@ -1,18 +1,22 @@
-## Client Side (Frontend)
+## System Requirements
 
-### Minimal Requirements
+![Collage](https://github.com/eurohouse/baron/blob/main/baron.002.08.png?raw=true)
+
+### Client Side (Frontend)
+
+#### Minimal Requirements
 * Device Type: Any
 * Operating System: Any
 * Infrastructure: Web 2.0 (IPv4, TCP, HTTP/2)
 * Components: Web Browser (HTML5, CSS3, JS ES6)
 
-### Recommended Requirements
+#### Recommended Requirements
 * Device Type: Any
 * Operating System: Any
 * Infrastructure: Web 2.0+ (IPv4/IPv6, TCP/UDP, HTTP/2+)
 * Components: Web Browser (HTML5+, CSS3+, JS ES6+, Blink/WebKit, V8)
 
-### Welcome Screen
+#### Welcome Screen
 
 After the package installation is completed, the app user interface with welcome screen will show up. Clicking on user avatar will prompt you to the main menu which you can set up by clicking Expand/Collapse button to adjust the menu elements as you wish to. You can also hide the avatar from the main menu and welcome screen, so to switch between these menus you can click on Escape button. You can define whether the main menu is being introduced with icons like in macOS-like web desktop or with the Eurohouse default menu button list. You can set up any wallpaper within the app, just install any wallpaper collection via Git and switch it with the Live Wallpaper Collection switcher on the top of the app screen. Wallpaper collections made by Eurohouse are specially designed for the app for the better app usage experience.
 
