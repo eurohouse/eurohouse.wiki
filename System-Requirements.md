@@ -2,17 +2,15 @@
 
 ### Minimal Requirements
 * Device Type: Any
-* Platform: Any
-* Connection: Internet
-* Components: Web Browser, HTML5, CSS3, JS ES6
-* Extensions: None
+* Operating System: Any
+* Infrastructure: Web 2.0 (IPv4, TCP, HTTP/2)
+* Components: Web Browser (HTML5, CSS3, JS ES6)
 
 ### Recommended Requirements
 * Device Type: Any
-* Platform: Any
-* Connection: Internet
-* Components: Web Browser, HTML5, CSS3, JS ES6, Blink, V8
-* Extensions: None
+* Operating System: Any
+* Infrastructure: Web 2.0+ (IPv4/IPv6, TCP/UDP, HTTP/2+)
+* Components: Web Browser (HTML5+, CSS3+, JS ES6+, Blink/WebKit, V8)
 
 ### Welcome Screen
 
@@ -24,17 +22,15 @@ Eurohouse UX/UI is an excellent solution for web hosting! One of its key feature
 
 ### Minimal Requirements
 * Device Type: Any
-* Platform: POSIX
-* Connection: Internet
-* Components: Git, Web Server, PHP, Text Editor, Terminal
-* Extensions: PHP Apache, PHP Multibyte String, PHP Iconv, PHP BCMath
+* Operating System: Any (UNIX, Bash, FHS)
+* Infrastructure: Web 2.0 (IPv4, TCP, HTTP/2)
+* Components: Git, Web Server (PHP), PHP
 
 ### Recommended Requirements
 * Device Type: Any
-* Platform: Linux
-* Connection: Internet
-* Components: Git, Apache HTTP Server, PHP, MySQL
-* Extensions: PHP Apache, PHP MBString, PHP GD, PHP Iconv, PHP BCMath, PHP Imagick
+* Operating System: Any (Linux 5.15+, Bash, FHS)
+* Infrastructure: Web 2.0+ (IPv4/IPv6, TCP/UDP, HTTP/2+)
+* Components: Git, Apache/httpd 2.4+ (PHP), PHP
 
 ### Deployment
 
