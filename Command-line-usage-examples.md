@@ -9,6 +9,9 @@
 ```
 # UX; font_ascii; font_latin; font_phone; font_greek; font_cyril; font_arabi; font_korea; font_china; font_other; font_emoji; theme; menu; icons;
 ```
+```
+# Lock; lock_background; lock_avatar; lock_music; lock_font; lock_sound;
+```
 ### Date and time formats
 ```
 date_format: Y-m-d; time_format: H:i:s; # ISO 8601;
