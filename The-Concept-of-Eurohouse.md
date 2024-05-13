@@ -15,6 +15,3 @@ In newer versions, there were some improvements such as borderless screen, alarm
 Then there are more improved ways to store the wallpaper collection data, with data being requested through different data arrays, localizations like Russian, Chinese and Arabic, conversions between various measurement systems, depending on localization, instant messaging functionality, more options for user profile customization, and more interesting features coming in the latest version of this web app from its GitHub source to the day.
 
 The latest version of Eurohouse web app includes such features as improved graphical user interface and command line, easier and more intuitive commands and an improved method of openin g and formatting JSON arrays. There's no need to manually enter user profile settings entries to a profile's JSON file: the app will do this routine job for you, adding entries from the app settings user defaults entry and remove those that are missing in the global app settings.
-
-### The Philosophy of Eurohouse
-
