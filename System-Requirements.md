@@ -4,17 +4,12 @@
 
 ### Client Side (Frontend)
 
-#### Minimal Requirements
-* Device Type: Any
-* Operating System: Any
-* Infrastructure: Web 2.0 (IPv4, TCP, HTTP/2)
-* Components: Web Browser (HTML5, CSS3, JS ES6)
-
-#### Recommended Requirements
-* Device Type: Any
-* Operating System: Any
-* Infrastructure: Web 2.0+ (IPv4/IPv6, TCP/UDP, HTTP/2+)
-* Components: Web Browser (HTML5+, CSS3+, JS ES6+, Blink/WebKit, V8)
+| System Requirements | Minimal                           | Recommended                                            |
+| ------------------- | --------------------------------- | ------------------------------------------------------ |
+| Device Type         | Any                               | Any                                                    |
+| Operating System    | Any                               | Any                                                    |
+| Infrastructure      | Web 2.0 (IPv4, TCP, HTTP/2)       | Web 2.0+ (IPv4/IPv6, TCP/UDP, HTTP/2+)                 |
+| Components          | Web Browser (HTML5, CSS3, JS ES6) | Web Browser (HTML5+, CSS3+, JS ES6+, Blink/WebKit, V8) |
 
 #### Welcome Screen
 
@@ -24,17 +19,12 @@ After the package installation is completed, the app user interface with welcome
 
 Eurohouse UX/UI is an excellent solution for web hosting! One of its key features is that this app can download packages even without third-party components.
 
-#### Minimal Requirements
-* Device Type: Any
-* Operating System: Any (UNIX, Bash, FHS)
-* Infrastructure: Web 2.0 (IPv4, TCP, HTTP/2)
-* Components: Git, Web Server (PHP), PHP
-
-#### Recommended Requirements
-* Device Type: Any
-* Operating System: Any (Linux 5.15+, Bash, FHS)
-* Infrastructure: Web 2.0+ (IPv4/IPv6, TCP/UDP, HTTP/2+)
-* Components: Git, Apache/httpd 2.4+ (PHP), PHP
+| System Requirements | Minimal                           | Recommended                                            |
+| ------------------- | --------------------------------- | ------------------------------------------------------ |
+| Device Type         | Any                               | Any                                                    |
+| Operating System    | Any (UNIX, Bash, FHS)             | Any (Linux 5.15+, Bash, FHS)                           |
+| Infrastructure      | Web 2.0 (IPv4, TCP, HTTP/2)       | Web 2.0+ (IPv4/IPv6, TCP/UDP, HTTP/2+)                 |
+| Components          | Git, Web Server (PHP), PHP        | Apache/httpd 2.4+ (PHP), PHP                           |
 
 #### Deployment
 
