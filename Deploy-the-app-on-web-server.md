@@ -1,4 +1,4 @@
-## Deploy on web server is no-brainer
+## Deploy the app on web server
 ![Collage](https://github.com/eurohouse/baron/blob/main/baron.002.11.png?raw=true)
 ### Deployment instructions
 Here are the instructions on how to host your own copy of Eurohouse UX/UI source code:
