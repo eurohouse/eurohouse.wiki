@@ -1,5 +1,5 @@
 ## Check your personal data
-![Collage](https://github.com/eurohouse/baron/blob/main/baron.001.12.png?raw=true)
+![Collage](https://github.com/eurohouse/baron/blob/main/baron.001.10.png?raw=true)
 ### Check currently set parameters
 ```
 back_color; fore_color; input_color; back_text_color; fore_text_color; input_text_color; blank_color; blank_text_color; arc_fore_color; arc_input_color; radius; box_shadow; gradient_deg; gloss; mute; opacity; background; avatar;
