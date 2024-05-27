@@ -1,8 +1,11 @@
 ## Harness the almighty power of Git
+
 ![](https://github.com/eurohouse/baron/blob/main/baron.001.13.png?raw=true)
+
 ### Getting started
 > [!NOTE]
 > Please run these commands in a sequential order. This sequence is designed for learning purposes. Once completed, it can be started with a fresh new experience, with all forementioned packages removed from the server.
+
 ### Installing single package
 ```
 get -i https://github.com/infofintech/dice>main
