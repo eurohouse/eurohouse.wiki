@@ -1,5 +1,5 @@
 ## Harness the almighty power of Git
-![Collage](https://github.com/eurohouse/baron/blob/main/baron.001.13.png?raw=true)
+![](https://github.com/eurohouse/baron/blob/main/baron.001.13.png?raw=true)
 ### Git-based package manager
 > [!NOTE]
 > Please run these commands in a sequential order
