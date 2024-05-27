@@ -24,6 +24,6 @@ The server-side platform specifications are defined as any UNIX-like system with
 | Device Type         | Any                                                         | Any (Desktop/Rack/VDS/VPS)                                      |
 | Operating System    | Any (UNIX-like, Bash, FHS)                                  | Any (Linux 5.15+, Bash, FHS, GNU)                               |
 | Infrastructure      | Web 2.0 (IPv4, TCP, HTTP/2)                                 | Web 2.0+ (IPv4/IPv6, TCP/UDP, HTTP/2+)                          |
-| Components          | Git, Text Editor, Web Server (PHP 7.4), PHP 7.4             | Git, Nano/Vim, Apache/httpd 2.4+ (PHP 8.0+), PHP 8.0+           |
+| Components          | Git\Text Editor\Web Server (PHP 7.4)\PHP 7.4             | Git\Nano/Vim\Apache/httpd 2.4+ (PHP 8.0+)\PHP 8.0+           |
 
 Eurohouse web app don't require any additional PHP library for its functioning. So the basic LAMP stack without MySQL is all you need.
