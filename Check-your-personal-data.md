@@ -1,6 +1,6 @@
 ## Check your personal data
 
-![](https://github.com/eurohouse/baron/blob/main/baron.001.05.png?raw=true)
+![](https://github.com/eurohouse/cappuccino/blob/main/cappuccino.000.02.png?raw=true)
 
 ### User Interface
 ```
