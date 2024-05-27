@@ -1,23 +1,30 @@
 ## Harness the almighty power of Git
 ![](https://github.com/eurohouse/baron/blob/main/baron.001.13.png?raw=true)
-### Git-based package manager
+### Getting started
 > [!NOTE]
-> Please run these commands in a sequential order
+> Please run these commands in a sequential order.
+> This cycle of actions can be repeated multiple times.
+### Installing single package
 ```
 get -i https://github.com/infofintech/dice>main
 ```
+### Replacing single packages
 ```
 get dice -r infofintech/tetris infofintech/pong>main
 ```
+### Replacing multiple packages
 ```
 get pong tetris -r https://github.com/infofintech/mario infofintech/flicker infofintech/chess>main
 ```
+### First remove, then install packages
 ```
 get mario flicker chess -p infofintech/rollercoaster>main infofintech/virtualcity
 ```
+### First install, then remove packages
 ```
 get rollercoaster virtualcity -m infofintech/snake infofintech/bomberman>main
 ```
+### Remove multiple packages
 ```
 get -d snake bomberman
 ```
