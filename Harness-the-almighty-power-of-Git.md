@@ -1,6 +1,6 @@
 ## Harness the almighty power of Git
 
-![](https://github.com/eurohouse/baron/blob/main/baron.000.20.png?raw=true)
+![](https://github.com/eurohouse/baron/blob/main/baron.002.08.png?raw=true)
 
 ### Getting started
 > [!NOTE]
