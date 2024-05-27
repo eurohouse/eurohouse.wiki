@@ -2,7 +2,7 @@
 ![](https://github.com/eurohouse/baron/blob/main/baron.002.10.png?raw=true)
 ### Client Side (Frontend)
 | System Requirements | Minimal                            | Recommended                                            |
-| ------------------- | ---------------------------------- | ------------------------------------------------------ |
+| :-------------------: | :----------------------------------: | :------------------------------------------------------: |
 | Device Type         | Any                                | Any                                                    |
 | Operating System    | Any                                | Any                                                    |
 | Infrastructure      | Web 2.0 (IPv4, TCP, HTTP/2)        | Web 2.0+ (IPv4/IPv6, TCP/UDP, HTTP/2+)                 |
