@@ -1,5 +1,5 @@
 ## Perfect solution for web hosting
-![Collage](https://github.com/eurohouse/baron/blob/main/baron.002.10.png?raw=true =250x)
+![](https://github.com/eurohouse/baron/blob/main/baron.002.10.png?raw=true)
 ### Client Side (Frontend)
 | System Requirements | Minimal                            | Recommended                                            |
 | ------------------- | ---------------------------------- | ------------------------------------------------------ |
