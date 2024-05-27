@@ -8,7 +8,7 @@ date_format: Y-m-d; time_format: H:i:s;
 ```
 date_format: d.m.Y; time_format: H:i:s;
 ```
-### British
+### Anglosphere
 ```
 date_format: M j Y; time_format: h:i A;
 ```
