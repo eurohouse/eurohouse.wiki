@@ -2,6 +2,8 @@
 
 ![](https://github.com/eurohouse/epoque/blob/main/epoque.000.14.png?raw=true)
 
+### Eurohouse Belle Époque Brand
+
 Eurohouse and its brand has its own unique style which was heavily influenced by Belle Époque historical period (1871-1914), borrowing its many elements of design and metaphors, including Victorian avatars, Eurohouse logo, Belle Époque-special wallpaper collection, and more. Eurohouse is a premium-class IT-brand masquerading as antique, pre-modern one, with special emphasis on the arts and technology of the pre-WWI Belle Époque era.
 
 ### Luxurious Imperial Design
