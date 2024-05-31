@@ -4,7 +4,7 @@
 
 ### User Interface
 ```
-back_color; fore_color; input_color; back_text_color; fore_text_color; input_text_color; blank_color; blank_text_color; arc_fore_color; arc_input_color; radius; box_shadow; gradient_deg; gloss; mute; opacity; background; avatar;
+back_color; fore_color; input_color; back_text_color; fore_text_color; input_text_color; blank_color; blank_text_color; arc_fore_color; arc_input_color; radius; box_shadow; gradient_deg; gloss; mute; opacity; audio_speed; video_speed; background; avatar; lock_music;
 ```
 
 ### Sound Scheme
@@ -19,5 +19,5 @@ font_ascii; font_latin; font_phone; font_greek; font_cyril; font_arabi; font_kor
 
 ### User Experience
 ```
-theme; menu; icons; lock_background; lock_avatar; lock_music; lock_font; lock_sound;
+theme; menu; icons; lock_background; lock_avatar; lock_font; lock_sound;
 ```
