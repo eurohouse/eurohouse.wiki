@@ -1,6 +1,6 @@
 ## The Concept of Eurohouse
 
-![Collage](https://github.com/infofintech/metro/blob/main/metro.euro.04.png?raw=true)
+![Collage](https://github.com/infofintech/metro/blob/main/metro.euro.02.png?raw=true)
 
 ### The History of EXPLORER
 
