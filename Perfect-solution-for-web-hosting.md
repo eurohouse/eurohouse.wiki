@@ -6,10 +6,10 @@
 
 Because it's a web application, client-side specifications like device type and end-user operating system are not neccessary, thus they are omitted.
 
-| System Requirements | Minimal | Recommended | Benchmark  |
-| :-----------------: | :-----: | :---------: | :--------: |
-| Device Type         | Any     | Any         | Desktop    |
-| Operating System    | Any     | Any         | Arch Linux |
+| System Requirements | Minimal | Recommended | Benchmark        |
+| :-----------------: | :-----: | :---------: | :--------------: |
+| Device Type         | Any     | Any         | Desktop          |
+| Operating System    | Any     | Any         | Ubuntu 24.04 LTS |
 | Infrastructure      | Web 2.0 (IPv4, TCP, HTTP/2) | Web 2.0+ (IPv4/IPv6, TCP/UDP, HTTP/2+) | Web 2.0 (IPv4/IPv6, TCP/UDP, HTTP/2) |
 | Components          | Web Browser (HTML5, CSS3, JS ES6) | Web Browser (HTML5+, CSS3+, JS ES6+, Blink/WebKit, V8) | Microsoft Edge |
 
