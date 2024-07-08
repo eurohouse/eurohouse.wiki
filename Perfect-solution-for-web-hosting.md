@@ -10,8 +10,8 @@ Because it's a web application, client-side specifications like device type and 
 | :-----------------: | :-----: | :---------: | :--------: |
 | Device Type         | Any     | Any         | Desktop    |
 | Operating System    | Any     | Any         | Arch Linux |
-| Infrastructure      | Web 2.0 (IPv4, TCP, HTTP/2) | Web 2.0+ (IPv4/IPv6, TCP/UDP, HTTP/2+) | Web 2.0 (IPv4/IPv6, TCP/UDP, HTTP/2+) |
-| Components          | Web Browser (HTML5, CSS3, JS ES6) | Web Browser (HTML5+, CSS3+, JS ES6+, Blink/WebKit, V8) | |
+| Infrastructure      | Web 2.0 (IPv4, TCP, HTTP/2) | Web 2.0+ (IPv4/IPv6, TCP/UDP, HTTP/2+) | Web 2.0 (IPv4/IPv6, TCP/UDP, HTTP/2) |
+| Components          | Web Browser (HTML5, CSS3, JS ES6) | Web Browser (HTML5+, CSS3+, JS ES6+, Blink/WebKit, V8) | Microsoft Edge |
 
 Eurohouse web app is optimized for mobile devices. It uses responsive design which looks the same way on every device.
 
@@ -19,11 +19,11 @@ Eurohouse web app is optimized for mobile devices. It uses responsive design whi
 
 The server-side platform specifications are defined as any UNIX-like system with working web server, PHP language support and Git already installed.
 
-| System Requirements | Minimal                                                     | Recommended                                                     |
-| :-----------------: | :---------------------------------------------------------: | :-------------------------------------------------------------: |
-| Device Type         | Any                                                         | Any (Desktop/Rack/VDS/VPS)                                      |
-| Operating System    | Any (UNIX-like, Bash, FHS)                                  | Any (Linux 5.15+, Bash, FHS, GNU)                               |
-| Infrastructure      | Web 2.0 (IPv4, TCP, HTTP/2)                                 | Web 2.0+ (IPv4/IPv6, TCP/UDP, HTTP/2+)                          |
-| Components          | Git, Text Editor, Web Server (PHP 7.4), PHP 7.4 (MCrypt)    | Git, Nano/Vim, Apache/httpd 2.4+ (PHP 8.0+), PHP 8.0+ (MCrypt)         |
+| System Requirements | Minimal | Recommended | Benchmark |
+| :-----------------: | :-----: | :---------: | :-------: |
+| Device Type         | Any     | Any (Desktop/Rack/VDS/VPS) | Desktop |
+| Operating System    | Any (UNIX-like, Bash, FHS) | Any (Linux 5.15+, Bash, FHS, GNU) | Arch Linux |
+| Infrastructure      | Web 2.0 (IPv4, TCP, HTTP/2) | Web 2.0+ (IPv4/IPv6, TCP/UDP, HTTP/2+) | Web 2.0 (IPv4/IPv6, TCP/UDP, HTTP/2) |
+| Components          | Git, Text Editor, Web Server (PHP 7.4), PHP 7.4 (MCrypt) | Git, Nano/Vim, Apache/httpd 2.4+ (PHP 8.0+), PHP 8.0+ (MCrypt) | Git, Microsoft Visual Studio Code, httpd 2.4 (PHP 8.3), PHP 8.3 (MCrypt) |
 
 Eurohouse web app don't require any additional PHP library for its functioning. So the basic LAMP stack without MySQL is all you need.
