@@ -4,42 +4,42 @@
 
 ### Without Page Reload
 
-¶ 0
 ```
+# Paragraph 0;
 # Music; lock_music;
 ```
-¶ 1
 ```
+# Paragraph 1;
 # Avatar; avatar;
 ```
-¶ 2
 ```
+# Paragraph 2;
 # Background; background;
 ```
-¶ 3
 ```
+# Paragraph 3;
 # UI; back_color; fore_color; input_color; back_text_color; fore_text_color; input_text_color; blank_color; blank_text_color; arc_fore_color; arc_input_color; opacity; radius; box_shadow; gradient_deg; gloss;
 ```
-¶ 4
 ```
+# Paragraph 4;
 # Display; pangram_ascii; pangram_cyril; reticle_choice_1; reticle_choice_2; reticle_choice_3; reticle_choice_4; reticle_choice_5;
 ```
-¶ 5
 ```
+# Paragraph 5;
 # Audio; mute; alarm_sound; ticking_sound; background_sound; focus_sound; type_sound; error_sound; notify_sound; bind_sound; hit_sound; suffer_sound;
 ```
 
 ### With Page Reload
 
-¶ 6
 ```
+# Paragraph 6;
 # Font; font_ascii; font_latin; font_phone; font_greek; font_cyril; font_arabi; font_korea; font_china; font_other; font_emoji;
 ```
-¶ 7
 ```
+# Paragraph 7;
 # UX; theme; menu; icons; faceoff;
 ```
-¶ 8
 ```
+# Paragraph 8;
 # Space; lock_background; lock_avatar; lock_font; lock_sound;
 ```
