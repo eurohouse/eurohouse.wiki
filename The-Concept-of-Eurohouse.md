@@ -1,6 +1,6 @@
 ## The Concept of Eurohouse
 
-![Collage](https://github.com/eurohouse/mascarpone/blob/main/mascarpone.003.01.png?raw=true)
+![Collage](https://github.com/eurohouse/oneiros/blob/main/oneiros.000.01.png?raw=true)
 
 ### The History of EXPLORER
 
