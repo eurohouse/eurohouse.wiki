@@ -23,6 +23,27 @@
 # Japanese; date_format: Y年n月j日; time_format: G時i分s秒;
 ```
 
+### Localizations
+
+```
+# Standard; units: EU; units_list: EU,US;
+```
+```
+# European; units: EU; units_list: EU,CH,GR,RU;
+```
+```
+# Anglosphere; units: GB; units_list: GB,US;
+```
+```
+# American; units: US; units_list: GB,US;
+```
+```
+# Chinese; units: CN; units_list: CN,JP,KR;
+```
+```
+# Japanese; units: JP; units_list: CN,JP,KR;
+```
+
 ### Numeric Systems (also used for data encoding)
 
 ```
@@ -42,4 +63,10 @@
 ```
 ```
 # Morse Code; numeric: .-;
+```
+```
+# Hiragana; numeric: あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろわゐゑをん;
+```
+```
+# Katakana; numeric: アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワヰヱヲン;
 ```
