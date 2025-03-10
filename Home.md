@@ -8,3 +8,11 @@ Welcome to the Eurohouse UX/UI Official GitHub wiki! Eurohouse is a powerful all
 
 > [!NOTE]
 > **Click on any wiki section you want to continue...**
+
+### Tips and Tricks
+
+Here's a command to include T-Pain's 1UP album tracks to your playlist:
+
+```
+\1up\rip to\- u up\etch\your x\dog b\e all w\keep this\ion time\l i w\here it\goat
+```
