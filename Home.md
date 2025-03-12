@@ -14,5 +14,5 @@ Welcome to the Eurohouse UX/UI Official GitHub wiki! Eurohouse is a powerful all
 Here's a command to include T-Pain's 1UP album tracks to your playlist:
 
 ```
-\1up\rip to\- u up\etch\your x\dog b\e all w\keep this\ion time\l i w\here it\goat
+\1up\rip\- u u\etch\ur x\og bi\e all w\ep th\on ti\l i w\comes\goat
 ```
