@@ -6,12 +6,12 @@
 
 Because it's a web application, client-side specifications like device type and end-user operating system are not neccessary, thus they are omitted.
 
-| System Requirements | Minimal                           | Recommended                        | Benchmark                |
-| :-----------------: | :-------------------------------: | :--------------------------------: | :----------------------: |
-| Device Type         | Any                               | Any                                | Desktop                  |
-| Operating System    | Any                               | Any                                | Manjaro (Linux 6.12.17)  |
-| Infrastructure      | Internet Connection               | Internet Connection                | Internet Connection      |
-| Components          | Web Browser (HTML5, CSS3, JS ES6) | Web Browser (HTML5, CSS3, JS ES6+) | Opera 12.15+ (Blink, V8) |
+| System Requirements | Minimal                       | Recommended                   | Benchmark                |
+| :-----------------: | :---------------------------: | :---------------------------: | :----------------------: |
+| Device Type         | Any                           | Any                           | Desktop                  |
+| Operating System    | Any                           | Any                           | Manjaro (Linux 6.12.17)  |
+| Infrastructure      | Internet Connection           | Internet Connection           | Internet Connection      |
+| Components          | Web Browser (HTML5, CSS3, JS) | Web Browser (HTML5, CSS3, JS) | Opera 12.15+ (Blink, V8) |
 
 Eurohouse web app is optimized for mobile devices. It uses responsive design which looks the same way on every device.
 
