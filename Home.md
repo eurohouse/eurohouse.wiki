@@ -22,4 +22,3 @@ Or TRY our favorite Vintage Café's playlist for a more relaxed mood:
 ```
 \vint:2\vint:1\vint:3\vint:4\vint:5\
 ```
-
