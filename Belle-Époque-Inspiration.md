@@ -8,5 +8,5 @@ Eurohouse and its brand has its own unique style which was heavily influenced by
 
 Immerse yourself in such a unique historical period where many technological advancements, scientific inventions and cultural movements were originated and taken place. Eurohouse brand digital products, such as web app itself, ephemera and wallpaper collections will be your personal companion in your historical enlightenment of such a beautiful, romanticized era in human history.
 
-> [!NOTE]
+> [!IMPORTANT]
 > **Eurohouse web app** has all the instant text messages encoded with only two characters: . and -, making a tribute to the way the Morse code is used in telegrams during the late 19th and early 20th century, hence the Belle Époque.
