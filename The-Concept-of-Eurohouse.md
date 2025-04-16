@@ -1,6 +1,6 @@
 ## The Concept of Eurohouse
 
-![Collage](https://github.com/eurohouse/oneiros/blob/main/oneiros.000.01.png?raw=true)
+![Eurohouse Imperial Banner](https://github.com/eurohouse/nightlife/blob/main/nightlife.000.01.png?raw=true)
 
 ### The History of EXPLORER
 
