@@ -16,3 +16,10 @@ Here's a command to include T-Pain's 1UP album tracks to your playlist:
 ```
 \1up\rip\- u u\etch\ur x\og bi\e all w\ep th\on ti\l i w\comes\goat
 ```
+
+Or TRY our favorite Vintage Café's playlist for a more relaxed mood:
+
+```
+\vint:2\vint:1\vint:3\vint:4\vint:5\
+```
+
