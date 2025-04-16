@@ -8,10 +8,10 @@ Because it's a web application, client-side specifications like device type and 
 
 | System Requirements | Minimal                       | Recommended                   | Benchmark                    |
 | :-----------------: | :---------------------------: | :---------------------------: | :--------------------------: |
-| Device Type         | Any                           | Any                           | Any (Desktop)                |
-| Operating System    | Any                           | Any                           | Windows 11 (Version 24H2)    |
+| Device Type         | Any (Desktop/Mobile)          | Any (Desktop/Mobile)          | Any (Desktop/Mobile)         |
+| Operating System    | Any (User Interface)          | Any (User Interface)          | Windows 11 (Version 24H2)    |
 | Infrastructure      | Internet Connection           | Internet Connection           | Internet Connection          |
-| Components          | Web Browser (HTML5, CSS3, JS) | Web Browser (HTML5, CSS3, JS) | Web Browser (Blink/Gecko)    |
+| Components          | Web Browser (Blink/Gecko)     | Web Browser (Blink/Gecko)     | Web Browser (Blink/Gecko)    |
 
 Eurohouse web app is optimized for mobile devices. It uses responsive design which looks the same way on every device.
 
