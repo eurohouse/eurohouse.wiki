@@ -1,9 +1,9 @@
 ## Harness the almighty power of Git
 
-![](https://github.com/eurohouse/baron/blob/main/baron.002.08.png?raw=true)
+![007 James Bond](https://github.com/eurohouse/baron/blob/main/baron.002.08.png?raw=true)
 
 ### Getting started
-> [!NOTE]
+> [!IMPORTANT]
 > Please run these commands in a sequential order. This sequence is designed for learning purposes. Once completed, it can be started with a fresh new experience, with all forementioned packages removed from the server.
 
 ### Installing single package
