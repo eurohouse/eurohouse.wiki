@@ -1,6 +1,6 @@
 ## Twitter-like messaging feature
 
-![](https://github.com/eurohouse/epoque/blob/main/epoque.000.13.png?raw=true)
+![La Belle Époque](https://github.com/eurohouse/epoque/blob/main/epoque.000.15.png?raw=true)
 
 ### Paying homage to the Twitter app
 
