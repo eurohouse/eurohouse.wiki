@@ -1,8 +1,8 @@
 ## Check your personal data
 
-![Museum of Orsay, Paris, France](https://github.com/eurohouse/cappuccino/blob/main/cappuccino.000.07.webp?raw=true)
+![A black-and-white editorial photo, Paris, France](https://github.com/eurohouse/cappuccino/blob/main/cappuccino.000.07.webp?raw=true)
 
-_Figure 1. Museum of Orsay, Paris, France_
+_Figure 1. A black-and-white editorial photo, Paris, France_
 
 ### Without Page Reload
 
