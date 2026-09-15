@@ -1,6 +1,8 @@
 ## Luxury of Communication
 
-![English Countryside](https://github.com/eurohouse/baron/blob/main/baron.000.17.png?raw=true)
+![English Countryside, UK](https://github.com/eurohouse/baron/blob/main/baron.000.17.webp?raw=true)
+
+_Figure 1. English Countryside, UK_
 
 ### Some kind of web-based Apple ecosystem
 
