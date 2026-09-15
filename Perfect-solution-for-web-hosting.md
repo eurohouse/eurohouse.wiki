@@ -1,6 +1,6 @@
 ## Perfect solution for web hosting
 
-![New York City shopping street in snowy weather, USA](https://github.com/eurohouse/baron/blob/main/baron.002.10.png?raw=true)
+![New York City shopping street in snowy weather, USA](https://github.com/eurohouse/baron/blob/main/baron.002.10.webp?raw=true)
 
 _Figure 1. New York City shopping street in snowy weather, USA_
 
