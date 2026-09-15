@@ -1,6 +1,8 @@
 ## The Concept of Eurohouse
 
-![Eurohouse Imperial Banner](https://github.com/eurohouse/nestor/blob/main/nestor.000.20.png?raw=true)
+![Eurohouse Imperial Banner](https://github.com/eurohouse/nestor/blob/main/nestor.000.20.webp?raw=true)
+
+_Figure 1. Eurohouse Imperial Banner_
 
 ### The History of EXPLORER
 
