@@ -1,6 +1,6 @@
 ## Define your clock's look and feel
 
-![Museum of Orsay, Paris, France](https://github.com/eurohouse/cappuccino/blob/main/cappuccino.000.06.png?raw=true)
+![Museum of Orsay, Paris, France](https://github.com/eurohouse/cappuccino/blob/main/cappuccino.000.06.webp?raw=true)
 
 _Figure 1. Museum of Orsay, Paris, France_
 
