@@ -1,6 +1,8 @@
 ## Check your personal data
 
-![](https://github.com/eurohouse/cappuccino/blob/main/cappuccino.000.07.png?raw=true)
+![Museum of Orsay, Paris, France](https://github.com/eurohouse/cappuccino/blob/main/cappuccino.000.07.webp?raw=true)
+
+_Figure 1. Museum of Orsay, Paris, France_
 
 ### Without Page Reload
 
