@@ -2,6 +2,8 @@
 
 ![007 James Bond](https://github.com/eurohouse/baron/blob/main/baron.002.08.png?raw=true)
 
+_Figure 1. 007 James Bond_
+
 ### Getting started
 > [!IMPORTANT]
 > Please run these commands in a sequential order. This sequence is designed for learning purposes. Once completed, it can be started with a fresh new experience, with all forementioned packages removed from the server.
