@@ -1,6 +1,6 @@
 ## Harness the almighty power of Git
 
-![007 James Bond](https://github.com/eurohouse/baron/blob/main/baron.002.08.png?raw=true)
+![007 James Bond](https://github.com/eurohouse/baron/blob/main/baron.002.08.webp?raw=true)
 
 _Figure 1. 007 James Bond_
 
