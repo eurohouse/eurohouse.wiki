@@ -1,6 +1,8 @@
 ## Belle Époque Inspiration
 
-![](https://github.com/eurohouse/epoque/blob/main/epoque.002.22.png?raw=true)
+![Figure 1. Belle Epoque in late 19th century Europe](https://github.com/eurohouse/epoque/blob/main/epoque.002.22.webp?raw=true)
+
+_Figure 1. Belle Epoque in late 19th century Europe_
 
 ### Eurohouse Belle Époque Brand
 
