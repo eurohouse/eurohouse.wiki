@@ -1,6 +1,8 @@
 ## Twitter-like messaging feature
 
-![La Belle Époque](https://github.com/eurohouse/epoque/blob/main/epoque.000.15.png?raw=true)
+![Belle Epoque in late 19th century Europe](https://github.com/eurohouse/epoque/blob/main/epoque.000.15.webp?raw=true)
+
+_Figure 1. Belle Epoque in late 19th century Europe_
 
 ### Paying homage to the Twitter app
 
