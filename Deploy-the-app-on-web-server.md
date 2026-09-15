@@ -1,6 +1,6 @@
 ## Deploy the app on web server
 
-![A shopping street in New York City, USA](https://github.com/eurohouse/baron/blob/main/baron.002.11.png?raw=true)
+![A shopping street in New York City, USA](https://github.com/eurohouse/baron/blob/main/baron.002.11.webp?raw=true)
 
 _Figure 1. A shopping street in New York City, USA_
 
